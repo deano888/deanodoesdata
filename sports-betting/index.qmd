@@ -5,7 +5,7 @@ listing:
   contents: "*/index.qmd"
   type: grid
   sort: "date desc"
-  fields: [title, description, read, date]
+  fields: [image, title, read, date]
   field-display-names:
     read: "Read"
 ---

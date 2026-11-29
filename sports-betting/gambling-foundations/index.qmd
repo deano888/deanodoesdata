@@ -5,7 +5,7 @@ author: "Dean Shaddick"
 date: 2026-11-11
 categories: ["Sports Betting", "Odds"]
 description: "Gambling foundations in four minutes: odds, probability and the margin the house builds into every price."
-# image: thumbnail.png   # add a 1200x630 image here for listings and social cards
+image: thumbnail.png   # add a 1200x630 image here for listings and social cards
 # custom fields for listings and the meta strip
 read: "4 min"
 level: "All"
