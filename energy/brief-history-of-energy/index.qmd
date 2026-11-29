@@ -6,7 +6,7 @@ date: 2026-11-19
 categories: ["Energy", "History"]
 description: "A light, eight-minute tour of energy on Earth: vents, sunlight, fire, coal, war, oil, atoms, carbon and sunshine again."
 body-classes: theme-plasma
-# image: thumbnail.png   # add a 1200x630 image here for listings and social cards
+image: thumbnail.png   # add a 1200x630 image here for listings and social cards
 read: "8 min"
 level: "All"
 ---
