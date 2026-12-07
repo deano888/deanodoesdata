@@ -473,3 +473,54 @@ body.theme-plasma .pullquote { color: var(--quote); }
   .keeling path { animation: none; stroke-dashoffset: 0; }
   .panel { transition: none; }
 }
+
+/* =========================================================
+   OTHER STUFF THEME · "LAGOON"
+   Sunset over the Pacific: peach → coral sky, teal → deep-sea water,
+   with foam-white bubbles. Matches the Pacific poster palette.
+   ========================================================= */
+body.theme-lagoon {
+  --page: #F2F7F7; --ink: #0E2F3A; --muted: #5C7680;
+  --dark: #0B3A4A; --on-dark: #E6F4F4;
+  --b-edge: linear-gradient(90deg, #FBD9A6, #F2A47A, #E07A5F, #1B98A8, #0B5A6E);
+  --title: linear-gradient(90deg, #E07A5F 0%, #D9705F 25%, #1B98A8 70%, #0B5A6E 100%);
+  --quote: #0E5E70; --tag-fg: #0E6A7C; --tag-border: #B5DCDF; --tag-bg: #FFFFFF;
+  --pill-bg: #DDEFEF; --cta: #FBD9A6; --cta-ink: #0B3A4A;
+}
+body.theme-lagoon .navbar { background: #0B2E3A !important; }
+body.theme-lagoon .quarto-title .title { background: var(--title); -webkit-background-clip: text; background-clip: text; color: transparent; }
+body.theme-lagoon .quarto-category { color: var(--tag-fg); border-color: var(--tag-border); background: var(--tag-bg); font-weight: 600; letter-spacing: .04em; }
+body.theme-lagoon .meta-strip span { color: #0B3A4A; }
+
+/* lagoon bands: deep water with a sunset or sea glow, and floating bubbles */
+.band.o1, .band.o2, .band.o3, .band.o4 {
+  color: #E6F4F4;
+  background:
+    radial-gradient(circle at 12% 18%, rgba(255,255,255,.18) 0 3px, transparent 4px),
+    radial-gradient(circle at 78% 70%, rgba(255,255,255,.14) 0 4px, transparent 5px),
+    radial-gradient(circle at 60% 30%, rgba(255,255,255,.12) 0 2px, transparent 3px),
+    radial-gradient(circle at 30% 85%, rgba(255,255,255,.12) 0 3px, transparent 4px),
+    radial-gradient(circle at 92% 0%, var(--glow) 0%, transparent 55%),
+    linear-gradient(180deg, var(--top) 0%, #0B3A4A 100%);
+  h2 { color: #FFFFFF; }
+  .num { color: var(--acc); text-shadow: 0 0 22px var(--glow); }
+  .kicker { background: var(--acc); color: #0B2E3A; }
+  strong { color: var(--acc); }
+  a { color: var(--acc); }
+}
+.band.o1 { --acc: #FBD9A6; --glow: rgba(242,164,122,.55); --top: #145266; }
+.band.o2 { --acc: #F2A47A; --glow: rgba(224,122,95,.50);  --top: #10495C; }
+.band.o3 { --acc: #7FE0D6; --glow: rgba(27,152,168,.55);  --top: #0E4456; }
+.band.o4 { --acc: #FBD9A6; --glow: rgba(127,224,214,.40); --top: #125063; }
+
+/* the poster itself, framed like a print */
+.poster-frame { margin: 1rem auto 2.6rem; max-width: 640px; text-align: center; }
+.poster-frame img { width: 100%; border-radius: 14px; box-shadow: 0 24px 50px -24px rgba(11,58,74,.6); }
+.poster-cap { font-size: .9rem; color: var(--muted); margin-top: .8rem; }
+
+/* call-to-action button */
+.btn-wave {
+  display: inline-block; margin-top: .6rem; background: var(--acc, #FBD9A6); color: #0B2E3A !important; text-decoration: none !important;
+  font-family: "Barlow Condensed", sans-serif; font-weight: 800; letter-spacing: .08em; text-transform: uppercase;
+  padding: .55rem 1.4rem; border-radius: 999px;
+}
