@@ -1,0 +1,78 @@
+---
+title: "Pacific Dataviz 2026"
+subtitle: "My entry for this year's Pacific Dataviz Challenge: rising seas, the islands on the front line, and the people fighting back."
+author: "Dean Shaddick"
+date: 2026-12-07
+categories: ["Data Viz", "Climate", "R"]
+description: "A poster about rising seas in the Pacific, made in R for the 2026 Pacific Dataviz Challenge."
+body-classes: theme-lagoon
+image: thumbnail.png
+read: "3 min"
+level: "All"
+---
+
+::: {.meta-strip}
+[⏱ 3 min read]{} [Made with R · ggplot2]{}
+:::
+
+```{=html}
+<div class="poster-frame">
+  <a href="poster.png" target="_blank"><img src="poster.png" alt="Poster: global sea levels rising since 1900, how much comes from melted ice, emissions per person vs people living near the sea, and Pacific nations leading the fight."></a>
+  <div class="poster-cap"><b>The Rising Wave</b>, my entry for the 2026 Pacific Dataviz Challenge. Click to open it full size.</div>
+</div>
+```
+
+::: {.band .o1}
+[01]{.num} [The challenge]{.kicker}
+
+## Data, with a mission
+
+Every year the **Pacific Dataviz Challenge** invites anyone, anywhere, to turn open Pacific data into a story. It's run by the Pacific Community (SPC) and powered by the **Pacific Data Hub**, the region's home for open data.
+
+It started in 2022, and it keeps growing: last year it drew **148 entries from 27 countries**. For its fifth edition in 2026, the theme was the one the Pacific can least afford to ignore: **climate change**.
+
+The organisers released a set of datasets with an open brief: pick your story, and make people care.
+:::
+
+::: {.band .o2}
+[02]{.num} [Why the Pacific]{.kicker}
+
+## The front line of a rising sea
+
+The ocean is getting warmer, and as it warms it expands. Add the water from melting glaciers and ice sheets, and the sea has risen about **21–24 cm since 1880**. That sounds small, until you remember that many Pacific atolls sit only a couple of metres above the waves.
+
+And it isn't a future problem: five small reef islands in the Solomon Islands have already vanished, and in Tuvalu more than half the population entered a ballot for a climate visa to Australia.
+:::
+
+::: {.band .o3}
+[03]{.num} [How I made it]{.kicker}
+
+## Four charts, one story
+
+The datasets came with an open brief, which is exciting and a little scary. I used AI as a thinking partner to explore the data and organise the story I wanted to tell, then built every chart in **R with ggplot2**.
+
+The poster reads from top to bottom, like a wave coming in:
+
+1. **The sea is rising**, and faster than before.
+2. **Why:** most of the recent rise comes from melted ice; the rest is warm water expanding.
+3. **Who pays:** the Pacific nations emit the least per person, yet many of their people live within reach of the sea.
+4. **Who's fighting back:** four Pacific stories of leadership.
+
+The biggest lesson wasn't technical. It was learning to connect separate datasets so that each chart answers the question the previous one raises. Along the way I picked up some new R techniques that genuinely surprised me with what ggplot2 can do.
+:::
+
+::: {.band .o4}
+[04]{.num} [Thank you]{.kicker}
+
+## Dive in
+
+A big thank you to the team behind the Challenge. It's a brilliant idea that deserves to make a real impact: it gets people around the world looking closely at the Pacific's data, and at the people behind it.
+
+What happens to the Pacific islands is a preview of what's coming to coastlines everywhere. Take a look at the other entries, explore the data, and maybe enter next year.
+
+<a class="btn-wave" href="https://pacificdatavizchallenge.org/" target="_blank">Visit the Pacific Dataviz Challenge →</a>
+:::
+
+::: {.sources-note}
+**Sources:** Pacific Dataviz Challenge and the Pacific Community (SPC); NOAA Climate.gov (global sea level); Albert et al., *Environmental Research Letters* (2016) (Solomon Islands); SBS News and Devpolicy (Falepili Union visa ballot).
+:::
