@@ -10,5 +10,11 @@
     "items": [
       "/energy/brief-history-of-energy/index.html"
     ]
+  },
+  {
+    "listing": "/other_stuff/index.html",
+    "items": [
+      "/other_stuff/pacific-dataviz-2026/index.html"
+    ]
   }
 ]

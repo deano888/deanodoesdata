@@ -7,25 +7,46 @@
     "text": "Gambling Foundations\n\n\n\nNov 11, 2026\n\n\n\n\n\n\nRead\n\n\n4 min\n\n\n\n\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "other_stuff/index.html",
-    "href": "other_stuff/index.html",
-    "title": "Off the Grid",
+    "objectID": "other_stuff/pacific-dataviz-2026/index.html",
+    "href": "other_stuff/pacific-dataviz-2026/index.html",
+    "title": "Pacific Dataviz 2026",
     "section": "",
-    "text": "Coming soon: a data-art poster about sea-level rise in the Pacific."
+    "text": "⏱ 3 min read Made with R · ggplot2"
   },
   {
-    "objectID": "energy/index.html",
-    "href": "energy/index.html",
-    "title": "Energy",
-    "section": "",
-    "text": "A Brief History of Energy\n\n\n\nNov 19, 2026\n\n\n\n\n\n\nRead\n\n\n8 min\n\n\n\n\n\n\n\n\nNo matching items"
+    "objectID": "other_stuff/pacific-dataviz-2026/index.html#data-with-a-mission",
+    "href": "other_stuff/pacific-dataviz-2026/index.html#data-with-a-mission",
+    "title": "Pacific Dataviz 2026",
+    "section": "Data, with a mission",
+    "text": "Data, with a mission\nEvery year the Pacific Dataviz Challenge invites anyone, anywhere, to turn open Pacific data into a story. It’s run by the Pacific Community (SPC) and powered by the Pacific Data Hub, the region’s home for open data.\nIt started in 2022, and it keeps growing: last year it drew 148 entries from 27 countries. For its fifth edition in 2026, the theme was the one the Pacific can least afford to ignore: climate change.\nThe organisers released a set of datasets with an open brief: pick your story, and make people care."
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
+    "objectID": "other_stuff/pacific-dataviz-2026/index.html#the-front-line-of-a-rising-sea",
+    "href": "other_stuff/pacific-dataviz-2026/index.html#the-front-line-of-a-rising-sea",
+    "title": "Pacific Dataviz 2026",
+    "section": "The front line of a rising sea",
+    "text": "The front line of a rising sea\nThe ocean is getting warmer, and as it warms it expands. Add the water from melting glaciers and ice sheets, and the sea has risen about 21–24 cm since 1880. That sounds small, until you remember that many Pacific atolls sit only a couple of metres above the waves.\nAnd it isn’t a future problem: five small reef islands in the Solomon Islands have already vanished, and in Tuvalu more than half the population entered a ballot for a climate visa to Australia."
+  },
+  {
+    "objectID": "other_stuff/pacific-dataviz-2026/index.html#four-charts-one-story",
+    "href": "other_stuff/pacific-dataviz-2026/index.html#four-charts-one-story",
+    "title": "Pacific Dataviz 2026",
+    "section": "Four charts, one story",
+    "text": "Four charts, one story\nThe datasets came with an open brief, which is exciting and a little scary. I used AI as a thinking partner to explore the data and organise the story I wanted to tell, then built every chart in R with ggplot2.\nThe poster reads from top to bottom, like a wave coming in:\n\nThe sea is rising, and faster than before.\nWhy: most of the recent rise comes from melted ice; the rest is warm water expanding.\nWho pays: the Pacific nations emit the least per person, yet many of their people live within reach of the sea.\nWho’s fighting back: four Pacific stories of leadership.\n\nThe biggest lesson wasn’t technical. It was learning to connect separate datasets so that each chart answers the question the previous one raises. Along the way I picked up some new R techniques that genuinely surprised me with what ggplot2 can do."
+  },
+  {
+    "objectID": "other_stuff/pacific-dataviz-2026/index.html#dive-in",
+    "href": "other_stuff/pacific-dataviz-2026/index.html#dive-in",
+    "title": "Pacific Dataviz 2026",
+    "section": "Dive in",
+    "text": "Dive in\nA big thank you to the team behind the Challenge. It’s a brilliant idea that deserves to make a real impact: it gets people around the world looking closely at the Pacific’s data, and at the people behind it.\nWhat happens to the Pacific islands is a preview of what’s coming to coastlines everywhere. Take a look at the other entries, explore the data, and maybe enter next year.\nVisit the Pacific Dataviz Challenge →"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Deano Does Data",
     "section": "",
-    "text": "Hi, I’m Dean. I’m a data analyst, and this is my notebook in public.\nI use this site to learn new skills, organise my projects and have some fun with data: energy and the environment, the maths behind sports odds, and the occasional creative side project.\nEverything here is written to be simple, curious and (hopefully) a little bit fun."
+    "text": "Deano Does Data\n    Curious about energy, numbers and the stories hiding in data.\n  \n\n  \n\n    \n      \n      \n        \n        \n      \n      01\n      \n        CO₂ in the air: 427 ppm and rising\n        Energy\n        Where our power comes from, and what it costs the planet.\n        Explore →\n      \n    \n\n    \n      \n        \n        \n      \n      0123456\n      02\n      \n        How many goals in a game? 0 · 1 · 2 · 3…\n        Sports Betting\n        Odds, probability and the maths behind the prices.\n        Explore →\n      \n    \n\n    \n      \n        \n      \n      03\n      \n        Coming soon: a poster about Pacific sea levels\n        Other Stuff\n        Artwork, side projects and experiments.\n        Explore →\n      \n    \n\n  \n\n  \n    NEW\n    \n      ⚡ A Brief History of Energy · 8 min\n      🎲 Gambling Foundations · 4 min\n      ⚡ A Brief History of Energy · 8 min\n      🎲 Gambling Foundations · 4 min"
   },
   {
     "objectID": "energy/brief-history-of-energy/index.html",
@@ -77,11 +98,25 @@
     "text": "Full circle\nSo where does our energy come from today? Still mostly from buried sunshine: coal, oil and gas. Only around one-sixth of the world’s energy comes from low-carbon sources like nuclear, hydro, wind and solar, although that share is growing fast, especially in electricity.\nBut zoom out and there’s a beautiful pattern. For almost all of history we ran on today’s sunshine: food, wood, wind and water. For two centuries we borrowed ancient sunshine from underground. It gave us the modern world, along with a carbon bill. Now we’re learning to run on today’s sunshine again, this time with silicon and steel instead of firewood.\n\n  Today's sunshinefood, wood, wind, water\n  Ancient sunshinecoal, oil, gas\n  Today's againsolar, wind, hydro\n\nNot to scale. If it were, the first block would be about a million years long and the second barely 200.\nAnd it’s getting cheaper fast. Between 1976 and 2019, the price of a solar panel fell by more than 99%:\n\n  1976$106per watt\n  →\n  2019$0.38per watt\n\nIn the first half of 2025, for the first time ever, renewables generated more of the world’s electricity than coal. The same sun that powered those first microbes is powering us again. This time, the carbon stays in the ground.\nNext time you flick a switch, charge your phone or put the kettle on, ask yourself: where did this energy come from, and what impact does it cause?!"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Deano Does Data",
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
     "section": "",
-    "text": "Deano Does Data\n    Curious about energy, numbers and the stories hiding in data.\n  \n\n  \n\n    \n      \n      \n        \n        \n      \n      01\n      \n        CO₂ in the air: 427 ppm and rising\n        Energy\n        Where our power comes from, and what it costs the planet.\n        Explore →\n      \n    \n\n    \n      \n        \n        \n      \n      0123456\n      02\n      \n        How many goals in a game? 0 · 1 · 2 · 3…\n        Sports Betting\n        Odds, probability and the maths behind the prices.\n        Explore →\n      \n    \n\n    \n      \n        \n      \n      03\n      \n        Coming soon: a poster about Pacific sea levels\n        Other Stuff\n        Artwork, side projects and experiments.\n        Explore →\n      \n    \n\n  \n\n  \n    NEW\n    \n      ⚡ A Brief History of Energy · 8 min\n      🎲 Gambling Foundations · 4 min\n      ⚡ A Brief History of Energy · 8 min\n      🎲 Gambling Foundations · 4 min"
+    "text": "Hi, I’m Dean. I’m a data analyst, and this is my notebook in public.\nI use this site to learn new skills, organise my projects and have some fun with data: energy and the environment, the maths behind sports odds, and the occasional creative side project.\nEverything here is written to be simple, curious and (hopefully) a little bit fun."
+  },
+  {
+    "objectID": "energy/index.html",
+    "href": "energy/index.html",
+    "title": "Energy",
+    "section": "",
+    "text": "A Brief History of Energy\n\n\n\nNov 19, 2026\n\n\n\n\n\n\nRead\n\n\n8 min\n\n\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "other_stuff/index.html",
+    "href": "other_stuff/index.html",
+    "title": "Other Stuff",
+    "section": "",
+    "text": "Pacific Dataviz 2026\n\n\n\nDec 7, 2026\n\n\n\n\n\n\nRead\n\n\n3 min\n\n\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "sports-betting/gambling-foundations/index.html",
