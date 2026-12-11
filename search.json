@@ -4,49 +4,70 @@
     "href": "sports-betting/index.html",
     "title": "Sports Betting",
     "section": "",
-    "text": "Gambling Foundations\n\n\n\nNov 11, 2026\n\n\n\n\n\n\nRead\n\n\n4 min\n\n\n\n\n\n\n\n\nNo matching items"
+    "text": "Benchmarking Sports Odds\n\n\n\nDec 11, 2026\n\n\n\n\n\n\nRead\n\n\n5 min\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nGambling Foundations\n\n\n\nNov 11, 2026\n\n\n\n\n\n\nRead\n\n\n4 min\n\n\n\n\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "other_stuff/pacific-dataviz-2026/index.html",
-    "href": "other_stuff/pacific-dataviz-2026/index.html",
-    "title": "Pacific Dataviz 2026",
+    "objectID": "sports-betting/benchmarking-sports-odds/index.html",
+    "href": "sports-betting/benchmarking-sports-odds/index.html",
+    "title": "Benchmarking Sports Odds",
     "section": "",
-    "text": "⏱ 3 min read Made with R · ggplot2"
+    "text": "⏱ 5 min read Level: All\nBenchmarking sports odds is surprisingly easy. You only need one simple metric, a bit of free data, and a healthy respect for the small print. Because comparing two numbers is easy. Comparing them fairly is where it gets interesting.\nOne thing that might surprise some people: RTPs haven’t really changed much over these six seasons."
   },
   {
-    "objectID": "other_stuff/pacific-dataviz-2026/index.html#data-with-a-mission",
-    "href": "other_stuff/pacific-dataviz-2026/index.html#data-with-a-mission",
-    "title": "Pacific Dataviz 2026",
-    "section": "Data, with a mission",
-    "text": "Data, with a mission\nEvery year the Pacific Dataviz Challenge invites anyone, anywhere, to turn open Pacific data into a story. It’s run by the Pacific Community (SPC) and powered by the Pacific Data Hub, the region’s home for open data.\nIt started in 2022, and it keeps growing: last year it drew 148 entries from 27 countries. For its fifth edition in 2026, the theme was the one the Pacific can least afford to ignore: climate change.\nThe organisers released a set of datasets with an open brief: pick your story, and make people care."
+    "objectID": "sports-betting/benchmarking-sports-odds/index.html#whats-hiding-in-the-price",
+    "href": "sports-betting/benchmarking-sports-odds/index.html#whats-hiding-in-the-price",
+    "title": "Benchmarking Sports Odds",
+    "section": "What’s hiding in the price",
+    "text": "What’s hiding in the price\nEvery sportsbook sets its odds to win a certain percentage of the money staked, in the long run. The trick is simple: they offer odds slightly lower than the true chance deserves.\nThe share of the money they expect to pay back is called the Return to Player, or RTP. Whatever is left over is the house’s expected profit.\nHere’s how it works on a real football market, the match result (home, draw or away):\n\n\n\n\nSelection\nOdds offered\nProbability (1 ÷ odds)\n\n\n\n\nHome\n1.58\n63.3%\n\n\nDraw\n4.33\n23.1%\n\n\nAway\n5.25\n19.0%\n\n\nTotal\n\n105.4%\n\n\n\n\nIn a fair world the three probabilities would add up to exactly 100%. Here they add up to 105.4%: that extra 5.4% is the bookmaker’s built-in margin. Turning it into RTP takes one step:\n\nRTP = 1 ÷ 105.4% = 94.9%\n\nSo for every €100 staked on this market, the book expects to pay back about €94.90 and keep about €5.10. The best part: RTP works for any market and any bookmaker, so it lets us compare them all with exactly the same ruler."
   },
   {
-    "objectID": "other_stuff/pacific-dataviz-2026/index.html#the-front-line-of-a-rising-sea",
-    "href": "other_stuff/pacific-dataviz-2026/index.html#the-front-line-of-a-rising-sea",
-    "title": "Pacific Dataviz 2026",
-    "section": "The front line of a rising sea",
-    "text": "The front line of a rising sea\nThe ocean is getting warmer, and as it warms it expands. Add the water from melting glaciers and ice sheets, and the sea has risen about 21–24 cm since 1880. That sounds small, until you remember that many Pacific atolls sit only a couple of metres above the waves.\nAnd it isn’t a future problem: five small reef islands in the Solomon Islands have already vanished, and in Tuvalu more than half the population entered a ballot for a climate visa to Australia."
+    "objectID": "sports-betting/benchmarking-sports-odds/index.html#the-results-are-in",
+    "href": "sports-betting/benchmarking-sports-odds/index.html#the-results-are-in",
+    "title": "Benchmarking Sports Odds",
+    "section": "The results are in",
+    "text": "The results are in\nThanks to the kind people at football-data.co.uk, there’s free historical odds data to play with. I compared three well-known sportsbooks across six seasons of Spain’s La Liga, from 2019/20 to 2024/25.\nThe headline is clear. Pinnacle returns noticeably more to its players than bet365 or William Hill. Over six seasons, here’s how much each one keeps, on average, from every €100 staked:\n\n  €5.20bet365 keeps\n  €5.62William Hill keeps\n  €2.88Pinnacle keeps\n\nSo that’s where to bet, right? Case closed?\nNot so fast."
   },
   {
-    "objectID": "other_stuff/pacific-dataviz-2026/index.html#four-charts-one-story",
-    "href": "other_stuff/pacific-dataviz-2026/index.html#four-charts-one-story",
-    "title": "Pacific Dataviz 2026",
-    "section": "Four charts, one story",
-    "text": "Four charts, one story\nThe datasets came with an open brief, which is exciting and a little scary. I used AI as a thinking partner to explore the data and organise the story I wanted to tell, then built every chart in R with ggplot2.\nThe poster reads from top to bottom, like a wave coming in:\n\nThe sea is rising, and faster than before.\nWhy: most of the recent rise comes from melted ice; the rest is warm water expanding.\nWho pays: the Pacific nations emit the least per person, yet many of their people live within reach of the sea.\nWho’s fighting back: four Pacific stories of leadership.\n\nThe biggest lesson wasn’t technical. It was learning to connect separate datasets so that each chart answers the question the previous one raises. Along the way I picked up some new R techniques that genuinely surprised me with what ggplot2 can do."
+    "objectID": "sports-betting/benchmarking-sports-odds/index.html#why-the-raw-numbers-can-mislead",
+    "href": "sports-betting/benchmarking-sports-odds/index.html#why-the-raw-numbers-can-mislead",
+    "title": "Benchmarking Sports Odds",
+    "section": "Why the raw numbers can mislead",
+    "text": "Why the raw numbers can mislead\nA fair benchmark compares like with like. And these three bookmakers are not quite alike. Several things push a bookmaker’s RTP up or down that have nothing to do with how generous it is:\n\n  🏪Shops vs onlineHigh-street shops mean rent, staff and tills. Those costs come out of the margin.\n  🎁Bonuses & promosFree bets and boosted odds give value back in other ways, so the headline odds can be lower.\n  📈Volume modelSome books aim for huge turnover at a thin margin, like a supermarket rather than a boutique.\n  🏛️Tax & territoryBetting taxes, licences, state monopolies and how much local competition there is all vary by country, and so do prices.\n\nIn this case the differences make a lot of sense. William Hill has a big high-street presence to pay for, and both it and bet365 spend heavily on promotions. Pinnacle, meanwhile, is famous for its high-volume, low-margin model and doesn’t do bonuses. They’re playing different games, so of course their prices look different.\n\n03 The twist\n\nTiming is everything\nThere’s one more thing we can’t ignore: when the odds were recorded. The main odds in this data were taken “some time” before kick-off, and we don’t know exactly when. But for Pinnacle, the data also includes the closing odds, the final price just before the match starts. Let’s add them:\n\n\n\n\nSeason\nPinnacle (earlier)\nPinnacle (closing)\nChange\n\n\n\n\n2019/20\n96.9%\n97.0%\n+0.1\n\n\n2020/21\n97.5%\n97.6%\n+0.1\n\n\n2021/22\n97.5%\n97.7%\n+0.2\n\n\n2022/23\n97.5%\n97.7%\n+0.2\n\n\n2023/24\n96.7%\n97.2%\n+0.5\n\n\n2024/25\n96.6%\n97.1%\n+0.5\n\n\n\n\nEvery single season, the closing price is more generous than the earlier one. That’s completely normal in sports betting. Days before a match, a bookmaker knows the least: team news is missing and it hasn’t yet seen how people are betting. So it protects itself with a bigger margin. As kick-off approaches and the uncertainty shrinks, it can afford to sharpen its prices.\nNotice that the gap has also grown in the last two seasons. Comparing an early price from one bookmaker with a closing price from another would be like comparing a flight booked six months ahead with one booked the night before.\n\n\n\n  A fair benchmark checklist\n  \n    One metric for everyone. RTP turns any set of odds into the same, comparable number.\n    Like with like. Same market, same league, same seasons.\n    Same moment in time. Early prices and closing prices are different products.\n    Know the business model. Shops, promos, volume and tax all shape the price."
   },
   {
-    "objectID": "other_stuff/pacific-dataviz-2026/index.html#dive-in",
-    "href": "other_stuff/pacific-dataviz-2026/index.html#dive-in",
-    "title": "Pacific Dataviz 2026",
-    "section": "Dive in",
-    "text": "Dive in\nA big thank you to the team behind the Challenge. It’s a brilliant idea that deserves to make a real impact: it gets people around the world looking closely at the Pacific’s data, and at the people behind it.\nWhat happens to the Pacific islands is a preview of what’s coming to coastlines everywhere. Take a look at the other entries, explore the data, and maybe enter next year.\nVisit the Pacific Dataviz Challenge →"
+    "objectID": "sports-betting/benchmarking-sports-odds/index.html#timing-is-everything",
+    "href": "sports-betting/benchmarking-sports-odds/index.html#timing-is-everything",
+    "title": "Benchmarking Sports Odds",
+    "section": "Timing is everything",
+    "text": "Timing is everything\nThere’s one more thing we can’t ignore: when the odds were recorded. The main odds in this data were taken “some time” before kick-off, and we don’t know exactly when. But for Pinnacle, the data also includes the closing odds, the final price just before the match starts. Let’s add them:\n\n\n\n\nSeason\nPinnacle (earlier)\nPinnacle (closing)\nChange\n\n\n\n\n2019/20\n96.9%\n97.0%\n+0.1\n\n\n2020/21\n97.5%\n97.6%\n+0.1\n\n\n2021/22\n97.5%\n97.7%\n+0.2\n\n\n2022/23\n97.5%\n97.7%\n+0.2\n\n\n2023/24\n96.7%\n97.2%\n+0.5\n\n\n2024/25\n96.6%\n97.1%\n+0.5\n\n\n\n\nEvery single season, the closing price is more generous than the earlier one. That’s completely normal in sports betting. Days before a match, a bookmaker knows the least: team news is missing and it hasn’t yet seen how people are betting. So it protects itself with a bigger margin. As kick-off approaches and the uncertainty shrinks, it can afford to sharpen its prices.\nNotice that the gap has also grown in the last two seasons. Comparing an early price from one bookmaker with a closing price from another would be like comparing a flight booked six months ahead with one booked the night before."
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Deano Does Data",
+    "objectID": "sports-betting/benchmarking-sports-odds/index.html#the-closing-line",
+    "href": "sports-betting/benchmarking-sports-odds/index.html#the-closing-line",
+    "title": "Benchmarking Sports Odds",
+    "section": "The closing line",
+    "text": "The closing line\nBetting is a lot like buying any other product. You can change where you buy, and get a better price. But you can also change when you buy. Both matter if you want the most bang for your buck, and both matter whenever you benchmark anything: flights, bread or football odds.\nCompare, by all means. Just make sure you’re comparing the same thing.\n\nPlease gamble responsibly. BeGambleAware (UK) · Jugar Bien (Spain)\n\n\nData: football-data.co.uk, Spanish La Liga match results and odds, 2019/20 to 2024/25. RTP calculated per match as 1 ÷ the sum of the implied probabilities, then averaged by season."
+  },
+  {
+    "objectID": "other_stuff/index.html",
+    "href": "other_stuff/index.html",
+    "title": "Other Stuff",
     "section": "",
-    "text": "Deano Does Data\n    Curious about energy, numbers and the stories hiding in data.\n  \n\n  \n\n    \n      \n      \n        \n        \n      \n      01\n      \n        CO₂ in the air: 427 ppm and rising\n        Energy\n        Where our power comes from, and what it costs the planet.\n        Explore →\n      \n    \n\n    \n      \n        \n        \n      \n      0123456\n      02\n      \n        How many goals in a game? 0 · 1 · 2 · 3…\n        Sports Betting\n        Odds, probability and the maths behind the prices.\n        Explore →\n      \n    \n\n    \n      \n        \n      \n      03\n      \n        Coming soon: a poster about Pacific sea levels\n        Other Stuff\n        Artwork, side projects and experiments.\n        Explore →\n      \n    \n\n  \n\n  \n    NEW\n    \n      ⚡ A Brief History of Energy · 8 min\n      🎲 Gambling Foundations · 4 min\n      ⚡ A Brief History of Energy · 8 min\n      🎲 Gambling Foundations · 4 min"
+    "text": "Pacific Dataviz 2026\n\n\n\nDec 7, 2026\n\n\n\n\n\n\nRead\n\n\n3 min\n\n\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "energy/index.html",
+    "href": "energy/index.html",
+    "title": "Energy",
+    "section": "",
+    "text": "A Brief History of Energy\n\n\n\nNov 19, 2026\n\n\n\n\n\n\nRead\n\n\n8 min\n\n\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "Hi, I’m Dean. I’m a data analyst, and this is my notebook in public.\nI use this site to learn new skills, organise my projects and have some fun with data: energy and the environment, the maths behind sports odds, and the occasional creative side project.\nEverything here is written to be simple, curious and (hopefully) a little bit fun."
   },
   {
     "objectID": "energy/brief-history-of-energy/index.html",
@@ -98,25 +119,46 @@
     "text": "Full circle\nSo where does our energy come from today? Still mostly from buried sunshine: coal, oil and gas. Only around one-sixth of the world’s energy comes from low-carbon sources like nuclear, hydro, wind and solar, although that share is growing fast, especially in electricity.\nBut zoom out and there’s a beautiful pattern. For almost all of history we ran on today’s sunshine: food, wood, wind and water. For two centuries we borrowed ancient sunshine from underground. It gave us the modern world, along with a carbon bill. Now we’re learning to run on today’s sunshine again, this time with silicon and steel instead of firewood.\n\n  Today's sunshinefood, wood, wind, water\n  Ancient sunshinecoal, oil, gas\n  Today's againsolar, wind, hydro\n\nNot to scale. If it were, the first block would be about a million years long and the second barely 200.\nAnd it’s getting cheaper fast. Between 1976 and 2019, the price of a solar panel fell by more than 99%:\n\n  1976$106per watt\n  →\n  2019$0.38per watt\n\nIn the first half of 2025, for the first time ever, renewables generated more of the world’s electricity than coal. The same sun that powered those first microbes is powering us again. This time, the carbon stays in the ground.\nNext time you flick a switch, charge your phone or put the kettle on, ask yourself: where did this energy come from, and what impact does it cause?!"
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Deano Does Data",
     "section": "",
-    "text": "Hi, I’m Dean. I’m a data analyst, and this is my notebook in public.\nI use this site to learn new skills, organise my projects and have some fun with data: energy and the environment, the maths behind sports odds, and the occasional creative side project.\nEverything here is written to be simple, curious and (hopefully) a little bit fun."
+    "text": "Deano Does Data\n    Curious about energy, numbers and the stories hiding in data.\n  \n\n  \n\n    \n      \n      \n        \n        \n      \n      01\n      \n        CO₂ in the air: 427 ppm and rising\n        Energy\n        Where our power comes from, and what it costs the planet.\n        Explore →\n      \n    \n\n    \n      \n        \n        \n      \n      0123456\n      02\n      \n        How many goals in a game? 0 · 1 · 2 · 3…\n        Sports Betting\n        Odds, probability and the maths behind the prices.\n        Explore →\n      \n    \n\n    \n      \n        \n      \n      03\n      \n        Coming soon: a poster about Pacific sea levels\n        Other Stuff\n        Artwork, side projects and experiments.\n        Explore →\n      \n    \n\n  \n\n  \n    NEW\n    \n      ⚡ A Brief History of Energy · 8 min\n      🎲 Gambling Foundations · 4 min\n      ⚡ A Brief History of Energy · 8 min\n      🎲 Gambling Foundations · 4 min"
   },
   {
-    "objectID": "energy/index.html",
-    "href": "energy/index.html",
-    "title": "Energy",
+    "objectID": "other_stuff/pacific-dataviz-2026/index.html",
+    "href": "other_stuff/pacific-dataviz-2026/index.html",
+    "title": "Pacific Dataviz 2026",
     "section": "",
-    "text": "A Brief History of Energy\n\n\n\nNov 19, 2026\n\n\n\n\n\n\nRead\n\n\n8 min\n\n\n\n\n\n\n\n\nNo matching items"
+    "text": "⏱ 3 min read Made with R · ggplot2"
   },
   {
-    "objectID": "other_stuff/index.html",
-    "href": "other_stuff/index.html",
-    "title": "Other Stuff",
-    "section": "",
-    "text": "Pacific Dataviz 2026\n\n\n\nDec 7, 2026\n\n\n\n\n\n\nRead\n\n\n3 min\n\n\n\n\n\n\n\n\nNo matching items"
+    "objectID": "other_stuff/pacific-dataviz-2026/index.html#data-with-a-mission",
+    "href": "other_stuff/pacific-dataviz-2026/index.html#data-with-a-mission",
+    "title": "Pacific Dataviz 2026",
+    "section": "Data, with a mission",
+    "text": "Data, with a mission\nEvery year the Pacific Dataviz Challenge invites anyone, anywhere, to turn open Pacific data into a story. It’s run by the Pacific Community (SPC) and powered by the Pacific Data Hub, the region’s home for open data.\nIt started in 2022, and it keeps growing: last year it drew 148 entries from 27 countries. For its fifth edition in 2026, the theme was the one the Pacific can least afford to ignore: climate change.\nThe organisers released a set of datasets with an open brief: pick your story, and make people care."
+  },
+  {
+    "objectID": "other_stuff/pacific-dataviz-2026/index.html#the-front-line-of-a-rising-sea",
+    "href": "other_stuff/pacific-dataviz-2026/index.html#the-front-line-of-a-rising-sea",
+    "title": "Pacific Dataviz 2026",
+    "section": "The front line of a rising sea",
+    "text": "The front line of a rising sea\nThe ocean is getting warmer, and as it warms it expands. Add the water from melting glaciers and ice sheets, and the sea has risen about 21–24 cm since 1880. That sounds small, until you remember that many Pacific atolls sit only a couple of metres above the waves.\nAnd it isn’t a future problem: five small reef islands in the Solomon Islands have already vanished, and in Tuvalu more than half the population entered a ballot for a climate visa to Australia."
+  },
+  {
+    "objectID": "other_stuff/pacific-dataviz-2026/index.html#four-charts-one-story",
+    "href": "other_stuff/pacific-dataviz-2026/index.html#four-charts-one-story",
+    "title": "Pacific Dataviz 2026",
+    "section": "Four charts, one story",
+    "text": "Four charts, one story\nThe datasets came with an open brief, which is exciting and a little scary. I used AI as a thinking partner to explore the data and organise the story I wanted to tell, then built every chart in R with ggplot2.\nThe poster reads from top to bottom, like a wave coming in:\n\nThe sea is rising, and faster than before.\nWhy: most of the recent rise comes from melted ice; the rest is warm water expanding.\nWho pays: the Pacific nations emit the least per person, yet many of their people live within reach of the sea.\nWho’s fighting back: four Pacific stories of leadership.\n\nThe biggest lesson wasn’t technical. It was learning to connect separate datasets so that each chart answers the question the previous one raises. Along the way I picked up some new R techniques that genuinely surprised me with what ggplot2 can do."
+  },
+  {
+    "objectID": "other_stuff/pacific-dataviz-2026/index.html#dive-in",
+    "href": "other_stuff/pacific-dataviz-2026/index.html#dive-in",
+    "title": "Pacific Dataviz 2026",
+    "section": "Dive in",
+    "text": "Dive in\nA big thank you to the team behind the Challenge. It’s a brilliant idea that deserves to make a real impact: it gets people around the world looking closely at the Pacific’s data, and at the people behind it.\nWhat happens to the Pacific islands is a preview of what’s coming to coastlines everywhere. Take a look at the other entries, explore the data, and maybe enter next year.\nVisit the Pacific Dataviz Challenge →"
   },
   {
     "objectID": "sports-betting/gambling-foundations/index.html",

@@ -2,19 +2,20 @@
   {
     "listing": "/sports-betting/index.html",
     "items": [
+      "/sports-betting/benchmarking-sports-odds/index.html",
       "/sports-betting/gambling-foundations/index.html"
-    ]
-  },
-  {
-    "listing": "/energy/index.html",
-    "items": [
-      "/energy/brief-history-of-energy/index.html"
     ]
   },
   {
     "listing": "/other_stuff/index.html",
     "items": [
       "/other_stuff/pacific-dataviz-2026/index.html"
+    ]
+  },
+  {
+    "listing": "/energy/index.html",
+    "items": [
+      "/energy/brief-history-of-energy/index.html"
     ]
   }
 ]
