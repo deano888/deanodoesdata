@@ -1,0 +1,164 @@
+---
+title: "Benchmarking Sports Odds"
+subtitle: "Who really offers the best prices? Six seasons of La Liga odds, one simple metric, and the caveats that change the story."
+author: "Dean Shaddick"
+date: 2026-12-11
+categories: ["Sports Betting", "Benchmarking"]
+description: "How to compare bookmakers fairly with one metric (RTP), six seasons of La Liga data, and the caveats that matter."
+image: thumbnail.png
+read: "5 min"
+level: "All"
+---
+
+::: {.meta-strip}
+[⏱ 5 min read]{} [Level: All]{}
+:::
+
+Benchmarking sports odds is surprisingly easy. You only need one simple metric, a bit of free data, and a healthy respect for the small print. Because comparing two numbers is easy. Comparing them **fairly** is where it gets interesting.
+
+::: {.band .sand}
+[01]{.num} [The metric]{.kicker}
+
+## What's hiding in the price
+
+Every sportsbook sets its odds to win a certain percentage of the money staked, in the long run. The trick is simple: they offer odds **slightly lower than the true chance** deserves.
+
+The share of the money they expect to pay back is called the **Return to Player**, or **RTP**. Whatever is left over is the house's expected profit.
+
+Here's how it works on a real football market, the match result (home, draw or away):
+
+::: {.odds-table}
+| Selection | Odds offered | Probability (1 ÷ odds) |
+|:----------|-------------:|-----------------------:|
+| Home      | 1.58         | 63.3%                  |
+| Draw      | 4.33         | 23.1%                  |
+| Away      | 5.25         | 19.0%                  |
+| **Total** |              | **105.4%**             |
+:::
+
+In a fair world the three probabilities would add up to exactly 100%. Here they add up to 105.4%: that extra 5.4% is the bookmaker's built-in margin. Turning it into RTP takes one step:
+
+::: {.formula}
+RTP = 1 ÷ **105.4%** = **94.9%**
+:::
+
+So for every €100 staked on this market, the book expects to pay back about €94.90 and keep about €5.10. The best part: RTP works for **any** market and **any** bookmaker, so it lets us compare them all with exactly the same ruler.
+:::
+
+::: {.band .sea}
+[02]{.num} [The data]{.kicker}
+
+## The results are in
+
+Thanks to the kind people at [football-data.co.uk](https://www.football-data.co.uk/){target="_blank"}, there's free historical odds data to play with. I compared three well-known sportsbooks across **six seasons of Spain's La Liga**, from 2019/20 to 2024/25.
+
+The headline is clear. **Pinnacle** returns noticeably more to its players than **bet365** or **William Hill**. Over six seasons, here's how much each one keeps, on average, from every €100 staked:
+
+```{=html}
+<div class="keep">
+  <div><span class="keep-num">€5.20</span><span class="keep-lab">bet365 keeps</span></div>
+  <div><span class="keep-num">€5.62</span><span class="keep-lab">William Hill keeps</span></div>
+  <div><span class="keep-num">€2.88</span><span class="keep-lab">Pinnacle keeps</span></div>
+</div>
+```
+
+So that's where to bet, right? Case closed?
+
+Not so fast.
+:::
+
+```{=html}
+<div class="rtp-bars">
+  <div class="rb-title">Average RTP, La Liga match result</div>
+  <div class="rb-sub">Six seasons, 2019/20 to 2024/25 · higher = better for the player</div>
+  <div class="rb-row"><span class="rb-name">Pinnacle</span><div class="rb-track"><div class="rb-fill top" style="width:71.2%"></div></div><span class="rb-val">97.1%</span></div>
+  <div class="rb-row"><span class="rb-name">bet365</span><div class="rb-track"><div class="rb-fill" style="width:48%"></div></div><span class="rb-val">94.8%</span></div>
+  <div class="rb-row"><span class="rb-name">William Hill</span><div class="rb-track"><div class="rb-fill" style="width:43.8%"></div></div><span class="rb-val">94.4%</span></div>
+  <div class="rb-note">Bars start at 90% so the differences are easy to see.</div>
+</div>
+```
+
+::: {.odds-table .light}
+| Season  | bet365 | William Hill | Pinnacle |
+|:--------|-------:|-------------:|---------:|
+| 2019/20 | 94.8%  | 95.2%        | 96.9%    |
+| 2020/21 | 94.7%  | 95.2%        | 97.5%    |
+| 2021/22 | 94.9%  | 94.3%        | 97.5%    |
+| 2022/23 | 94.8%  | 94.0%        | 97.5%    |
+| 2023/24 | 94.9%  | 92.8%        | 96.7%    |
+| 2024/25 | 94.7%  | 94.8%        | 96.6%    |
+:::
+
+One thing that might surprise some people: RTPs **haven't really changed much** over these six seasons.
+
+::: {.pullquote .long}
+The world cannot be understood without numbers.<br>But the world cannot be understood with numbers alone.
+:::
+
+::: {.quote-by}
+Hans Rosling, *Factfulness* (2018)
+:::
+
+## Why the raw numbers can mislead
+
+A fair benchmark compares like with like. And these three bookmakers are not quite alike. Several things push a bookmaker's RTP up or down that have nothing to do with how generous it is:
+
+```{=html}
+<div class="caveats">
+  <div class="caveat"><div class="cv-ico">🏪</div><div class="cv-name">Shops vs online</div><p>High-street shops mean rent, staff and tills. Those costs come out of the margin.</p></div>
+  <div class="caveat"><div class="cv-ico">🎁</div><div class="cv-name">Bonuses & promos</div><p>Free bets and boosted odds give value back in other ways, so the headline odds can be lower.</p></div>
+  <div class="caveat"><div class="cv-ico">📈</div><div class="cv-name">Volume model</div><p>Some books aim for huge turnover at a thin margin, like a supermarket rather than a boutique.</p></div>
+  <div class="caveat"><div class="cv-ico">🏛️</div><div class="cv-name">Tax & territory</div><p>Betting taxes, licences, state monopolies and how much local competition there is all vary by country, and so do prices.</p></div>
+</div>
+```
+
+In this case the differences make a lot of sense. William Hill has a big high-street presence to pay for, and both it and bet365 spend heavily on promotions. Pinnacle, meanwhile, is famous for its high-volume, low-margin model and doesn't do bonuses. They're playing different games, so of course their prices look different.
+
+::: {.band .coral}
+[03]{.num} [The twist]{.kicker}
+
+## Timing is everything
+
+There's one more thing we can't ignore: **when** the odds were recorded. The main odds in this data were taken "some time" before kick-off, and we don't know exactly when. But for Pinnacle, the data also includes the **closing odds**, the final price just before the match starts. Let's add them:
+
+::: {.odds-table}
+| Season  | Pinnacle (earlier) | Pinnacle (closing) | Change |
+|:--------|-------------------:|-------------------:|-------:|
+| 2019/20 | 96.9%              | 97.0%              | +0.1   |
+| 2020/21 | 97.5%              | 97.6%              | +0.1   |
+| 2021/22 | 97.5%              | 97.7%              | +0.2   |
+| 2022/23 | 97.5%              | 97.7%              | +0.2   |
+| 2023/24 | 96.7%              | 97.2%              | +0.5   |
+| 2024/25 | 96.6%              | 97.1%              | +0.5   |
+:::
+
+Every single season, the closing price is **more generous** than the earlier one. That's completely normal in sports betting. Days before a match, a bookmaker knows the least: team news is missing and it hasn't yet seen how people are betting. So it protects itself with a bigger margin. As kick-off approaches and the uncertainty shrinks, it can afford to sharpen its prices.
+
+Notice that the gap has also **grown** in the last two seasons. Comparing an early price from one bookmaker with a closing price from another would be like comparing a flight booked six months ahead with one booked the night before.
+:::
+
+```{=html}
+<div class="checklist">
+  <div class="cl-head">A fair benchmark checklist</div>
+  <ul>
+    <li><b>One metric for everyone.</b> RTP turns any set of odds into the same, comparable number.</li>
+    <li><b>Like with like.</b> Same market, same league, same seasons.</li>
+    <li><b>Same moment in time.</b> Early prices and closing prices are different products.</li>
+    <li><b>Know the business model.</b> Shops, promos, volume and tax all shape the price.</li>
+      </ul>
+</div>
+```
+
+## The closing line
+
+Betting is a lot like buying any other product. You can change **where** you buy, and get a better price. But you can also change **when** you buy. Both matter if you want the most bang for your buck, and both matter whenever you benchmark anything: flights, bread or football odds.
+
+Compare, by all means. Just make sure you're comparing the same thing.
+
+::: {.safer-gambling}
+**Please gamble responsibly.** [BeGambleAware](https://www.begambleaware.org/){target="_blank"} (UK) · [Jugar Bien](https://www.jugarbien.es/){target="_blank"} (Spain)
+:::
+
+::: {.sources-note}
+**Data:** football-data.co.uk, Spanish La Liga match results and odds, 2019/20 to 2024/25. RTP calculated per match as 1 ÷ the sum of the implied probabilities, then averaged by season.
+:::

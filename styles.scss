@@ -524,3 +524,68 @@ body.theme-lagoon .meta-strip span { color: #0B3A4A; }
   font-family: "Barlow Condensed", sans-serif; font-weight: 800; letter-spacing: .08em; text-transform: uppercase;
   padding: .55rem 1.4rem; border-radius: 999px;
 }
+
+/* =========================================================
+   SPORTS: benchmarking components (spectrum palette)
+   ========================================================= */
+/* RTP league table: horizontal bars */
+.rtp-bars { background: #FFFFFF; border-radius: 20px; padding: 1.3rem 1.5rem 1.1rem; margin: 2rem 0 2.4rem;
+  box-shadow: 0 1px 0 rgba(26,24,48,.04), 0 12px 32px -18px rgba(59,91,219,.4); }
+.rb-title { font-family: "Bitter", serif; font-weight: 800; font-size: 1.3rem; color: var(--ink); }
+.rb-sub { color: var(--muted); font-size: .9rem; margin-bottom: 1rem; }
+.rb-row { display: grid; grid-template-columns: 9rem 1fr 4.2rem; align-items: center; gap: .8rem; margin: .55rem 0; }
+.rb-name { font-family: "Barlow Condensed", sans-serif; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--ink); }
+.rb-track { background: #EEF0FA; border-radius: 999px; height: 1.6rem; overflow: hidden; }
+.rb-fill { height: 100%; border-radius: 999px; background: linear-gradient(90deg, #0A9DB0, #3B5BDB); }
+.rb-fill.top { background: linear-gradient(90deg, #3B5BDB, #7D2AE8); }
+.rb-fill.close { background: linear-gradient(90deg, #7D2AE8, #FF8FD1); }
+.rb-val { font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: 1.35rem; color: var(--ink); text-align: right; }
+.rb-note { font-size: .82rem; color: var(--muted); margin-top: .6rem; }
+
+/* "per €100" keep-the-change strip */
+.keep { display: grid; grid-template-columns: repeat(3, 1fr); gap: .7rem; margin: 1.2rem 0 .4rem; }
+.keep > div { background: rgba(255,255,255,.09); border: 1px solid rgba(255,255,255,.14); border-radius: 14px; padding: .8rem .6rem; text-align: center; }
+.keep-num { display: block; font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: 2.2rem; line-height: 1; }
+.keep-lab { display: block; font-size: .8rem; opacity: .85; margin-top: .3rem; }
+
+/* four caveat cards */
+.caveats { display: grid; grid-template-columns: repeat(4, 1fr); gap: .8rem; margin: 2rem 0 2.4rem; }
+.caveat { background: #FFFFFF; border-radius: 18px; padding: 1rem 1rem .9rem; position: relative; overflow: hidden;
+  box-shadow: 0 1px 0 rgba(26,24,48,.04), 0 12px 30px -18px rgba(59,91,219,.45); }
+.caveat::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 5px; background: var(--b-edge); }
+.cv-ico { font-size: 1.6rem; line-height: 1; }
+.cv-name { font-family: "Bitter", serif; font-weight: 800; font-size: 1.05rem; color: var(--ink); margin: .45rem 0 .25rem; }
+.caveat p { font-size: .88rem; color: var(--muted); margin: 0; line-height: 1.45; }
+
+/* benchmarking checklist */
+.checklist { border-radius: 18px; padding: 1.2rem 1.5rem .8rem; margin: 2rem 0; border: 2px solid transparent;
+  background: linear-gradient(#FFFFFF, #FFFFFF) padding-box, var(--b-edge) border-box; }
+.checklist .cl-head { font-family: "Barlow Condensed", sans-serif; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: #3B5BDB; font-size: .95rem; }
+.checklist ul { list-style: none; padding-left: 0; margin: .5rem 0 0; }
+.checklist li { padding: .3rem 0 .3rem 2rem; position: relative; }
+.checklist li::before { content: "✓"; position: absolute; left: 0; top: .25rem; width: 1.4rem; height: 1.4rem; border-radius: 50%;
+  background: linear-gradient(135deg, #0A9DB0, #7D2AE8); color: #fff; font-size: .8rem; display: flex; align-items: center; justify-content: center; font-weight: 700; }
+
+.quote-by { text-align: center; color: var(--muted); font-size: .92rem; margin: -2.2rem 0 2.6rem; }
+
+@media (max-width: 760px) {
+  .rb-row { grid-template-columns: 6.5rem 1fr 3.4rem; gap: .5rem; }
+  .keep { grid-template-columns: 1fr; }
+  .caveats { grid-template-columns: 1fr 1fr; }
+}
+
+/* links inside coloured bands pick up the band's accent */
+.band a { color: inherit; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.band.sand a { text-decoration-color: var(--b1-acc); }
+.band.sea a { text-decoration-color: var(--b2-acc); }
+.band.coral a { text-decoration-color: var(--b3-acc); }
+
+/* odds table on the light page (outside a band) */
+.odds-table.light td { background: #FFFFFF; color: var(--ink); }
+.odds-table.light td:last-child { color: #6741D9; }
+.odds-table.light th { color: var(--muted); }
+.caveat { text-align: center; }
+.pullquote.long { font-size: 1.35rem; max-width: 42rem; }
+@media (max-width: 600px) { .pullquote.long { font-size: 1.15rem; } }
+/* centre every value in odds tables */
+.odds-table th, .odds-table td, .odds-table td:first-child { text-align: center !important; }
