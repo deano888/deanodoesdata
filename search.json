@@ -49,25 +49,46 @@
     "text": "The closing line\nBetting is a lot like buying any other product. You can change where you buy, and get a better price. But you can also change when you buy. Both matter if you want the most bang for your buck, and both matter whenever you benchmark anything: flights, bread or football odds.\nCompare, by all means. Just make sure you’re comparing the same thing.\n\nPlease gamble responsibly. BeGambleAware (UK) · Jugar Bien (Spain)\n\n\nData: football-data.co.uk, Spanish La Liga match results and odds, 2019/20 to 2024/25. RTP calculated per match as 1 ÷ the sum of the implied probabilities, then averaged by season."
   },
   {
-    "objectID": "other_stuff/index.html",
-    "href": "other_stuff/index.html",
-    "title": "Other Stuff",
+    "objectID": "other_stuff/pacific-dataviz-2026/index.html",
+    "href": "other_stuff/pacific-dataviz-2026/index.html",
+    "title": "Pacific Dataviz 2026",
     "section": "",
-    "text": "Pacific Dataviz 2026\n\n\n\nDec 7, 2026\n\n\n\n\n\n\nRead\n\n\n3 min\n\n\n\n\n\n\n\n\nNo matching items"
+    "text": "⏱ 3 min read Made with R · ggplot2"
   },
   {
-    "objectID": "energy/index.html",
-    "href": "energy/index.html",
-    "title": "Energy",
-    "section": "",
-    "text": "A Brief History of Energy\n\n\n\nNov 19, 2026\n\n\n\n\n\n\nRead\n\n\n8 min\n\n\n\n\n\n\n\n\nNo matching items"
+    "objectID": "other_stuff/pacific-dataviz-2026/index.html#data-with-a-mission",
+    "href": "other_stuff/pacific-dataviz-2026/index.html#data-with-a-mission",
+    "title": "Pacific Dataviz 2026",
+    "section": "Data, with a mission",
+    "text": "Data, with a mission\nEvery year the Pacific Dataviz Challenge invites anyone, anywhere, to turn open Pacific data into a story. It’s run by the Pacific Community (SPC) and powered by the Pacific Data Hub, the region’s home for open data.\nIt started in 2022, and it keeps growing: last year it drew 148 entries from 27 countries. For its fifth edition in 2026, the theme was the one the Pacific can least afford to ignore: climate change.\nThe organisers released a set of datasets with an open brief: pick your story, and make people care."
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
+    "objectID": "other_stuff/pacific-dataviz-2026/index.html#the-front-line-of-a-rising-sea",
+    "href": "other_stuff/pacific-dataviz-2026/index.html#the-front-line-of-a-rising-sea",
+    "title": "Pacific Dataviz 2026",
+    "section": "The front line of a rising sea",
+    "text": "The front line of a rising sea\nThe ocean is getting warmer, and as it warms it expands. Add the water from melting glaciers and ice sheets, and the sea has risen about 21–24 cm since 1880. That sounds small, until you remember that many Pacific atolls sit only a couple of metres above the waves.\nAnd it isn’t a future problem: five small reef islands in the Solomon Islands have already vanished, and in Tuvalu more than half the population entered a ballot for a climate visa to Australia."
+  },
+  {
+    "objectID": "other_stuff/pacific-dataviz-2026/index.html#four-charts-one-story",
+    "href": "other_stuff/pacific-dataviz-2026/index.html#four-charts-one-story",
+    "title": "Pacific Dataviz 2026",
+    "section": "Four charts, one story",
+    "text": "Four charts, one story\nThe datasets came with an open brief, which is exciting and a little scary. I used AI as a thinking partner to explore the data and organise the story I wanted to tell, then built every chart in R with ggplot2.\nThe poster reads from top to bottom, like a wave coming in:\n\nThe sea is rising, and faster than before.\nWhy: most of the recent rise comes from melted ice; the rest is warm water expanding.\nWho pays: the Pacific nations emit the least per person, yet many of their people live within reach of the sea.\nWho’s fighting back: four Pacific stories of leadership.\n\nThe biggest lesson wasn’t technical. It was learning to connect separate datasets so that each chart answers the question the previous one raises. Along the way I picked up some new R techniques that genuinely surprised me with what ggplot2 can do."
+  },
+  {
+    "objectID": "other_stuff/pacific-dataviz-2026/index.html#dive-in",
+    "href": "other_stuff/pacific-dataviz-2026/index.html#dive-in",
+    "title": "Pacific Dataviz 2026",
+    "section": "Dive in",
+    "text": "Dive in\nA big thank you to the team behind the Challenge. It’s a brilliant idea that deserves to make a real impact: it gets people around the world looking closely at the Pacific’s data, and at the people behind it.\nWhat happens to the Pacific islands is a preview of what’s coming to coastlines everywhere. Take a look at the other entries, explore the data, and maybe enter next year.\nVisit the Pacific Dataviz Challenge →"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Deano Does Data",
     "section": "",
-    "text": "Hi, I’m Dean. I’m a data analyst, and this is my notebook in public.\nI use this site to learn new skills, organise my projects and have some fun with data: energy and the environment, the maths behind sports odds, and the occasional creative side project.\nEverything here is written to be simple, curious and (hopefully) a little bit fun."
+    "text": "Deano Does Data\n    Curious about energy, numbers and the stories hiding in data.\n  \n\n  \n\n    \n      \n      \n        \n        \n      \n      01\n      \n        CO₂ in the air: 427 ppm and rising\n        Energy\n        Where our power comes from, and what it costs the planet.\n        Explore →\n      \n    \n\n    \n      \n        \n        \n      \n      0123456\n      02\n      \n        How many goals in a game? 0 · 1 · 2 · 3…\n        Sports Betting\n        Odds, probability and the maths behind the prices.\n        Explore →\n      \n    \n\n    \n      \n        \n      \n      03\n      \n        Coming soon: a poster about Pacific sea levels\n        Other Stuff\n        Artwork, side projects and experiments.\n        Explore →\n      \n    \n\n  \n\n  \n    NEW\n    \n      ⚡ A Brief History of Energy · 8 min\n      🎲 Gambling Foundations · 4 min\n      ⚡ A Brief History of Energy · 8 min\n      🎲 Gambling Foundations · 4 min"
   },
   {
     "objectID": "energy/brief-history-of-energy/index.html",
@@ -119,46 +140,67 @@
     "text": "Full circle\nSo where does our energy come from today? Still mostly from buried sunshine: coal, oil and gas. Only around one-sixth of the world’s energy comes from low-carbon sources like nuclear, hydro, wind and solar, although that share is growing fast, especially in electricity.\nBut zoom out and there’s a beautiful pattern. For almost all of history we ran on today’s sunshine: food, wood, wind and water. For two centuries we borrowed ancient sunshine from underground. It gave us the modern world, along with a carbon bill. Now we’re learning to run on today’s sunshine again, this time with silicon and steel instead of firewood.\n\n  Today's sunshinefood, wood, wind, water\n  Ancient sunshinecoal, oil, gas\n  Today's againsolar, wind, hydro\n\nNot to scale. If it were, the first block would be about a million years long and the second barely 200.\nAnd it’s getting cheaper fast. Between 1976 and 2019, the price of a solar panel fell by more than 99%:\n\n  1976$106per watt\n  →\n  2019$0.38per watt\n\nIn the first half of 2025, for the first time ever, renewables generated more of the world’s electricity than coal. The same sun that powered those first microbes is powering us again. This time, the carbon stays in the ground.\nNext time you flick a switch, charge your phone or put the kettle on, ask yourself: where did this energy come from, and what impact does it cause?!"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Deano Does Data",
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
     "section": "",
-    "text": "Deano Does Data\n    Curious about energy, numbers and the stories hiding in data.\n  \n\n  \n\n    \n      \n      \n        \n        \n      \n      01\n      \n        CO₂ in the air: 427 ppm and rising\n        Energy\n        Where our power comes from, and what it costs the planet.\n        Explore →\n      \n    \n\n    \n      \n        \n        \n      \n      0123456\n      02\n      \n        How many goals in a game? 0 · 1 · 2 · 3…\n        Sports Betting\n        Odds, probability and the maths behind the prices.\n        Explore →\n      \n    \n\n    \n      \n        \n      \n      03\n      \n        Coming soon: a poster about Pacific sea levels\n        Other Stuff\n        Artwork, side projects and experiments.\n        Explore →\n      \n    \n\n  \n\n  \n    NEW\n    \n      ⚡ A Brief History of Energy · 8 min\n      🎲 Gambling Foundations · 4 min\n      ⚡ A Brief History of Energy · 8 min\n      🎲 Gambling Foundations · 4 min"
+    "text": "Hi, I’m Dean. I’m a data analyst, and this is my notebook in public.\nI use this site to learn new skills, organise my projects and have some fun with data: energy and the environment, the maths behind sports odds, and the occasional creative side project.\nEverything here is written to be simple, curious and (hopefully) a little bit fun."
   },
   {
-    "objectID": "other_stuff/pacific-dataviz-2026/index.html",
-    "href": "other_stuff/pacific-dataviz-2026/index.html",
-    "title": "Pacific Dataviz 2026",
+    "objectID": "energy/index.html",
+    "href": "energy/index.html",
+    "title": "Energy",
     "section": "",
-    "text": "⏱ 3 min read Made with R · ggplot2"
+    "text": "A Brief History of Energy\n\n\n\nNov 19, 2026\n\n\n\n\n\n\nRead\n\n\n8 min\n\n\n\n\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "other_stuff/pacific-dataviz-2026/index.html#data-with-a-mission",
-    "href": "other_stuff/pacific-dataviz-2026/index.html#data-with-a-mission",
-    "title": "Pacific Dataviz 2026",
-    "section": "Data, with a mission",
-    "text": "Data, with a mission\nEvery year the Pacific Dataviz Challenge invites anyone, anywhere, to turn open Pacific data into a story. It’s run by the Pacific Community (SPC) and powered by the Pacific Data Hub, the region’s home for open data.\nIt started in 2022, and it keeps growing: last year it drew 148 entries from 27 countries. For its fifth edition in 2026, the theme was the one the Pacific can least afford to ignore: climate change.\nThe organisers released a set of datasets with an open brief: pick your story, and make people care."
+    "objectID": "other_stuff/index.html",
+    "href": "other_stuff/index.html",
+    "title": "Other Stuff",
+    "section": "",
+    "text": "Summer Mobile Vibes\n\n\n\nDec 11, 2026\n\n\n\n\n\n\nRead\n\n\n7 min\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPacific Dataviz 2026\n\n\n\nDec 7, 2026\n\n\n\n\n\n\nRead\n\n\n3 min\n\n\n\n\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "other_stuff/pacific-dataviz-2026/index.html#the-front-line-of-a-rising-sea",
-    "href": "other_stuff/pacific-dataviz-2026/index.html#the-front-line-of-a-rising-sea",
-    "title": "Pacific Dataviz 2026",
-    "section": "The front line of a rising sea",
-    "text": "The front line of a rising sea\nThe ocean is getting warmer, and as it warms it expands. Add the water from melting glaciers and ice sheets, and the sea has risen about 21–24 cm since 1880. That sounds small, until you remember that many Pacific atolls sit only a couple of metres above the waves.\nAnd it isn’t a future problem: five small reef islands in the Solomon Islands have already vanished, and in Tuvalu more than half the population entered a ballot for a climate visa to Australia."
+    "objectID": "other_stuff/summer-mobile-vibes/index.html",
+    "href": "other_stuff/summer-mobile-vibes/index.html",
+    "title": "Summer Mobile Vibes",
+    "section": "",
+    "text": "⏱ 7 min read Made with R\nEvery August, as the temperature soars, Madrid empties. The shutters come down, the traffic thins, and a good part of the city heads for the coast. I live in Marbella, so I can vouch for this.\nPeople take their phones with them, and phones lean on the mobile network. So I asked a simple question: does the summer migration show up in the network? When a town fills up, does its mobile signal slow down? And does the city everyone left behind speed up?\nThe short answer, from seven summers of open speed-test data: Madrid’s network gets faster every summer, and Marbella’s usually gets slower.\nTo avoid cherry-picking my own town, I compared three places with three very different summers:"
   },
   {
-    "objectID": "other_stuff/pacific-dataviz-2026/index.html#four-charts-one-story",
-    "href": "other_stuff/pacific-dataviz-2026/index.html#four-charts-one-story",
-    "title": "Pacific Dataviz 2026",
-    "section": "Four charts, one story",
-    "text": "Four charts, one story\nThe datasets came with an open brief, which is exciting and a little scary. I used AI as a thinking partner to explore the data and organise the story I wanted to tell, then built every chart in R with ggplot2.\nThe poster reads from top to bottom, like a wave coming in:\n\nThe sea is rising, and faster than before.\nWhy: most of the recent rise comes from melted ice; the rest is warm water expanding.\nWho pays: the Pacific nations emit the least per person, yet many of their people live within reach of the sea.\nWho’s fighting back: four Pacific stories of leadership.\n\nThe biggest lesson wasn’t technical. It was learning to connect separate datasets so that each chart answers the question the previous one raises. Along the way I picked up some new R techniques that genuinely surprised me with what ggplot2 can do."
+    "objectID": "other_stuff/summer-mobile-vibes/index.html#millions-of-taps-on-go",
+    "href": "other_stuff/summer-mobile-vibes/index.html#millions-of-taps-on-go",
+    "title": "Summer Mobile Vibes",
+    "section": "Millions of taps on “Go”",
+    "text": "Millions of taps on “Go”\nEvery time someone taps Go on the Speedtest app, the result is logged with its location. Ookla, the company behind the app, publishes the totals for free as open data.\nThe world is cut into a grid of tiles about 610 metres across, a few city blocks each. For every tile and every quarter since 2019, the data gives:\n\naverage download and upload speed\naverage latency (the delay before data starts to arrive)\nhow many tests were run, and on how many devices\n\nI kept the mobile tiles inside each town from 2019 to 2026: roughly 1,600 tiles in Madrid, 180 in Marbella and 150 in San Sebastián.\nOne thing to know about the speeds: each tile gives an average, and I average those again, weighted by tests. That runs higher than the medians Ookla quotes in its own reports. Ookla put the whole Comunidad de Madrid at about 89 Mbps in the first half of 2025, for example, well below my figures for the city. So the speeds here are best read against each other, summer against expected, not against other sources."
   },
   {
-    "objectID": "other_stuff/pacific-dataviz-2026/index.html#dive-in",
-    "href": "other_stuff/pacific-dataviz-2026/index.html#dive-in",
-    "title": "Pacific Dataviz 2026",
-    "section": "Dive in",
-    "text": "Dive in\nA big thank you to the team behind the Challenge. It’s a brilliant idea that deserves to make a real impact: it gets people around the world looking closely at the Pacific’s data, and at the people behind it.\nWhat happens to the Pacific islands is a preview of what’s coming to coastlines everywhere. Take a look at the other entries, explore the data, and maybe enter next year.\nVisit the Pacific Dataviz Challenge →"
+    "objectID": "other_stuff/summer-mobile-vibes/index.html#what-should-summer-look-like",
+    "href": "other_stuff/summer-mobile-vibes/index.html#what-should-summer-look-like",
+    "title": "Summer Mobile Vibes",
+    "section": "What should summer look like?",
+    "text": "What should summer look like?\nNetworks get faster every year as 5G rolls out. Marbella’s average download speed went from about 40 Mbps in 2019 to over 200 Mbps by the second half of 2025. So comparing this August with last August would mostly measure new masts, not crowds.\nInstead, each summer is compared with its own expected value: the average of the quarter before it (April to June) and the quarter after it (October to December). The yearly upgrade cancels out, and what’s left is the summer effect.\n\nExpected = (spring + autumn) ÷ 2\n\nIt’s the same idea as expected versus actual in betting: you can only call a result surprising once you know what was expected.\nI looked at two numbers:\n\nBusyness: how many more (or fewer) devices were active in summer than expected\nSpeed: how much faster (or slower) downloads were than expected"
+  },
+  {
+    "objectID": "other_stuff/summer-mobile-vibes/index.html#three-towns-three-summers",
+    "href": "other_stuff/summer-mobile-vibes/index.html#three-towns-three-summers",
+    "title": "Summer Mobile Vibes",
+    "section": "Three towns, three summers",
+    "text": "Three towns, three summers\nEach town has its own summer personality, and the network shows it. The chart below shows the download speed in every quarter since 2019, with the summers in colour. The short black line on each summer bar is its expected value. If a summer bar stops below its line, that summer was slower than expected.\n\n  \n  Summer bars in colour, expected summer as a black line.\n\n\n  MadridBreathes out\n    −11%devices+7%speed\n  MarbellaStrains\n    +27%devices−15%speed\n  San SebastiánCopes\n    +23%devices+3%speed\n\nMadrid: the city that breathes out. Every crimson bar pokes just above its black line: downloads were faster than expected in all seven summers, by about 7% in a typical summer. About 11% fewer devices are active in summer, and fewer people sharing the masts means more speed for those who stay.\nMarbella: the town that strains. About 27% more devices arrive in a typical summer, and most orange bars fall short of their lines, most clearly in 2022 and 2024. Speeds came in below expected in five of seven summers, by about 15% in a typical summer.\n2025 is the odd one out: the summer bar sits 17% above its line, but the data also shows no extra devices that summer. That’s strange, because the Costa del Sol had a record August in 2025. It looks like a quirk in the data rather than an empty Marbella (see the caveats below), so I don’t read much into 2025. Summer 2026 has no line yet, because October to December isn’t published, but its bar is already about 19% below spring.\nSan Sebastián: the town that copes. It takes almost as big a crowd as Marbella, about 23% more devices, yet most blue bars reach their lines: 3% above expected in a typical summer. Maybe its network has more spare room, or the visitors spread out more. That’s a question for another day.\nIts bars jump around more because fewer tests are run there. The deep dip in 2025 is real but overstated: a handful of very busy testers weigh heavily on the average. Counted more fairly, with each device or each tile counting once, it’s a 15–26% dip, in a summer when, as in Marbella, the data oddly shows no extra devices. That same summer, MasOrange was switching off the MásMóvil mobile network and moving customers onto Orange’s. That’s a big change in the Basque Country, where Euskaltel (part of MasOrange) provides over half of all mobile and fibre services.\n\nA bigger crowd doesn’t automatically mean a slower network.\n\nWhat matters is how much spare room each town’s network has when the crowd arrives.\n\n03 The small print\n\nWhat to be careful about\nThe pattern is real, but the data has quirks worth knowing.\nOne reassurance first: I re-ran every summer three ways, weighting speeds by tests, by devices and by the median tile. Madrid comes out faster and Marbella slower in a typical summer, whichever way you count.\n\n\n\n  🤖 RobotsTwo Madrid tiles ran 4,000 to 9,700 tests a quarter from just 3 to 25 devices, mostly at over 500 Mbps: automatic test rigs. In some quarters they were half of all Madrid tests, so I left out any tile with more than 100 tests per device (a normal tile has 1 to 3). The same rule caught a smaller tester in San Sebastián, which slips back in just under the limit in summer 2025.\n  📅 Quarters, not monthsThe open data comes in quarters, so August is averaged with July and September. The real August squeeze is probably sharper than these numbers show.\n  🔍 Small towns, small samplesMarbella and San Sebastián log only about 400 to 1,300 tests a quarter. A few heavy-testing tiles can swing a whole quarter: San Sebastián's 44% drop in 2025 shrinks to 15–26% when each device or tile counts once.\n  😤 People test when it's slowA speed test is often run because the connection feels bad, so the data leans towards frustrated users. That bias should push all three towns in a similar direction, though.\n  ❓ Summer 2025 is oddIn every other year, Marbella and San Sebastián gain 16% to 57% more devices in summer. In 2025 neither gains any, despite a record August on the Costa del Sol. That points to a change in who was running Speedtest, not a missing crowd. The crowd is back in the 2026 data.\n\n\n04 Why it matters\n\nPhones are a live census\nPhones show where people are, season by season, almost in real time. Spain’s national statistics office (INE) already uses aggregated mobile operator data to track tourists. A town like Marbella effectively has two populations, a winter one and a summer one, and every network, water pipe and health centre has to serve the bigger one.\nThe network is also more than a convenience. It’s how a bank transfer goes through, how a taxi finds you, and how an emergency alert reaches you. A network that slows down when the crowd arrives is a small annoyance on a beach day. During a flood or a heatwave, it could matter a lot more. That’s the subject of a future article.\n\n\n\n  Next steps for this piece\n  \n    Add Sevilla and Tarifa, to see whether the Marbella pattern holds across Andalucía\n    Use exact town boundaries instead of rough boxes\n    Look at home broadband too: many summer visitors in Marbella stay in second homes on fibre\n  \n\n\nData: Speedtest by Ookla Global Fixed and Mobile Network Performance Maps, licensed CC BY-NC-SA 4.0. Analysis in R. Charts by the author, shared under the same licence."
+  },
+  {
+    "objectID": "other_stuff/summer-mobile-vibes/index.html#what-to-be-careful-about",
+    "href": "other_stuff/summer-mobile-vibes/index.html#what-to-be-careful-about",
+    "title": "Summer Mobile Vibes",
+    "section": "What to be careful about",
+    "text": "What to be careful about\nThe pattern is real, but the data has quirks worth knowing.\nOne reassurance first: I re-ran every summer three ways, weighting speeds by tests, by devices and by the median tile. Madrid comes out faster and Marbella slower in a typical summer, whichever way you count."
+  },
+  {
+    "objectID": "other_stuff/summer-mobile-vibes/index.html#phones-are-a-live-census",
+    "href": "other_stuff/summer-mobile-vibes/index.html#phones-are-a-live-census",
+    "title": "Summer Mobile Vibes",
+    "section": "Phones are a live census",
+    "text": "Phones are a live census\nPhones show where people are, season by season, almost in real time. Spain’s national statistics office (INE) already uses aggregated mobile operator data to track tourists. A town like Marbella effectively has two populations, a winter one and a summer one, and every network, water pipe and health centre has to serve the bigger one.\nThe network is also more than a convenience. It’s how a bank transfer goes through, how a taxi finds you, and how an emergency alert reaches you. A network that slows down when the crowd arrives is a small annoyance on a beach day. During a flood or a heatwave, it could matter a lot more. That’s the subject of a future article."
   },
   {
     "objectID": "sports-betting/gambling-foundations/index.html",

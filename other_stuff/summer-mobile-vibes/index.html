@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Dean Shaddick">
+<meta name="dcterms.date" content="2026-12-11">
+<meta name="description" content="As Madrid empties and the coast fills up, does the mobile network notice? Seven summers of open Speedtest data.">
+
+<title>Summer Mobile Vibes – Deano Does Data</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-9d4bf2f9f90607ccceb34d00912c3032.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+
+</head>
+
+<body class="nav-fixed theme-lagoon fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../../index.html">
+    <span class="navbar-title">Deano Does Data</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../energy/index.html"> 
+<span class="menu-text">Energy</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../sports-betting/index.html"> 
+<span class="menu-text">Sports Betting</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../other_stuff/index.html"> 
+<span class="menu-text">Other Stuff</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../about.html"> 
+<span class="menu-text">About</span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/deano888"> <i class="bi bi-github" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://www.linkedin.com/in/deanoshaddick/"> <i class="bi bi-linkedin" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+            <div id="quarto-search" class="" title="Search"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Summer Mobile Vibes</h1>
+<p class="subtitle lead">What happens to your signal when Spain goes on holiday? Seven summers of speed tests in Madrid, Marbella and San Sebastián.</p>
+  <div class="quarto-categories">
+    <div class="quarto-category">Data</div>
+    <div class="quarto-category">Mobile networks</div>
+    <div class="quarto-category">R</div>
+  </div>
+  </div>
+
+<div>
+  <div class="description">
+    As Madrid empties and the coast fills up, does the mobile network notice? Seven summers of open Speedtest data.
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Dean Shaddick </p>
+          </div>
+  </div>
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">December 11, 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="meta-strip">
+<p><span>⏱ 7 min read</span> <span>Made with R</span></p>
+</div>
+<p>Every August, as the temperature soars, <strong>Madrid empties</strong>. The shutters come down, the traffic thins, and a good part of the city heads for the coast. I live in Marbella, so I can vouch for this.</p>
+<p>People take their phones with them, and phones lean on the mobile network. So I asked a simple question: <strong>does the summer migration show up in the network?</strong> When a town fills up, does its mobile signal slow down? And does the city everyone left behind speed up?</p>
+<p>The short answer, from seven summers of open speed-test data: <strong>Madrid’s network gets faster every summer, and Marbella’s usually gets slower.</strong></p>
+<p>To avoid cherry-picking my own town, I compared three places with three very different summers:</p>
+<div class="towns">
+  <div class="town t-madrid"><div class="t-ico">🏙️</div><div class="t-name">Madrid</div><div class="t-mood">The city people leave</div></div>
+  <div class="town t-marbella"><div class="t-ico">🏖️</div><div class="t-name">Marbella</div><div class="t-mood">The sunny south they head for</div></div>
+  <div class="town t-sanse"><div class="t-ico">🌊</div><div class="t-name">San Sebastián</div><div class="t-mood">The cooler escape in the north</div></div>
+</div>
+<div class="band o1">
+<p><span class="num">01</span> <span class="kicker">The data</span></p>
+<section id="millions-of-taps-on-go" class="level2">
+<h2 class="anchored" data-anchor-id="millions-of-taps-on-go">Millions of taps on “Go”</h2>
+<p>Every time someone taps <strong>Go</strong> on the Speedtest app, the result is logged with its location. Ookla, the company behind the app, publishes the totals for free as open data.</p>
+<p>The world is cut into a grid of tiles about <strong>610 metres across</strong>, a few city blocks each. For every tile and every quarter since 2019, the data gives:</p>
+<ul>
+<li>average <strong>download</strong> and <strong>upload</strong> speed</li>
+<li>average <strong>latency</strong> (the delay before data starts to arrive)</li>
+<li>how many <strong>tests</strong> were run, and on how many <strong>devices</strong></li>
+</ul>
+<p>I kept the mobile tiles inside each town from 2019 to 2026: roughly <strong>1,600 tiles in Madrid, 180 in Marbella and 150 in San Sebastián</strong>.</p>
+<p>One thing to know about the speeds: each tile gives an average, and I average those again, weighted by tests. That runs higher than the medians Ookla quotes in its own reports. Ookla put the whole Comunidad de Madrid at about 89 Mbps in the first half of 2025, for example, well below my figures for the city. So the speeds here are best read <strong>against each other</strong>, summer against expected, not against other sources.</p>
+</section>
+</div>
+<div class="band o2">
+<p><span class="num">02</span> <span class="kicker">The baseline</span></p>
+<section id="what-should-summer-look-like" class="level2">
+<h2 class="anchored" data-anchor-id="what-should-summer-look-like">What should summer look like?</h2>
+<p>Networks get faster every year as 5G rolls out. Marbella’s average download speed went from about <strong>40 Mbps in 2019 to over 200 Mbps</strong> by the second half of 2025. So comparing this August with last August would mostly measure new masts, not crowds.</p>
+<p>Instead, each summer is compared with <strong>its own expected value</strong>: the average of the quarter before it (April to June) and the quarter after it (October to December). The yearly upgrade cancels out, and what’s left is the summer effect.</p>
+<div class="formula">
+<p>Expected = (<strong>spring</strong> + <strong>autumn</strong>) ÷ 2</p>
+</div>
+<p>It’s the same idea as expected versus actual in betting: you can only call a result surprising once you know what was expected.</p>
+<p>I looked at two numbers:</p>
+<ul>
+<li><strong>Busyness:</strong> how many more (or fewer) devices were active in summer than expected</li>
+<li><strong>Speed:</strong> how much faster (or slower) downloads were than expected</li>
+</ul>
+</section>
+</div>
+<div class="chart-card">
+  <img src="expected-summer.png" alt="Bar chart for Marbella 2024: Q2 110 Mbps, Q4 144 Mbps, so the expected summer is 127 Mbps, but the actual summer was 100 Mbps, 21% below expected.">
+  <div class="cc-cap">Marbella, 2024: summer should have been about 127 Mbps. It came in at 100, 21% short.</div>
+</div>
+<section id="three-towns-three-summers" class="level2">
+<h2 class="anchored" data-anchor-id="three-towns-three-summers">Three towns, three summers</h2>
+<p>Each town has its own summer personality, and the network shows it. The chart below shows the download speed in every quarter since 2019, with the summers in colour. The short black line on each summer bar is its expected value. <strong>If a summer bar stops below its line, that summer was slower than expected.</strong></p>
+<div class="chart-card">
+  <img src="summers-by-quarter.png" alt="Quarterly download speeds for Madrid, Marbella and San Sebastián from 2019 to 2026, with summer bars in colour and a black line marking each expected summer.">
+  <div class="cc-cap">Summer bars in colour, expected summer as a black line.</div>
+</div>
+<div class="towns">
+  <div class="town t-madrid"><div class="t-name">Madrid</div><div class="t-mood">Breathes out</div>
+    <div class="t-stats"><div><span class="t-num">−11%</span><span class="t-lab">devices</span></div><div><span class="t-num">+7%</span><span class="t-lab">speed</span></div></div></div>
+  <div class="town t-marbella"><div class="t-name">Marbella</div><div class="t-mood">Strains</div>
+    <div class="t-stats"><div><span class="t-num">+27%</span><span class="t-lab">devices</span></div><div><span class="t-num">−15%</span><span class="t-lab">speed</span></div></div></div>
+  <div class="town t-sanse"><div class="t-name">San Sebastián</div><div class="t-mood">Copes</div>
+    <div class="t-stats"><div><span class="t-num">+23%</span><span class="t-lab">devices</span></div><div><span class="t-num">+3%</span><span class="t-lab">speed</span></div></div></div>
+</div>
+<p><strong>Madrid: the city that breathes out.</strong> Every crimson bar pokes just above its black line: downloads were faster than expected in <strong>all seven summers</strong>, by about 7% in a typical summer. About 11% fewer devices are active in summer, and fewer people sharing the masts means more speed for those who stay.</p>
+<p><strong>Marbella: the town that strains.</strong> About 27% more devices arrive in a typical summer, and most orange bars fall short of their lines, most clearly in 2022 and 2024. Speeds came in below expected in <strong>five of seven summers</strong>, by about 15% in a typical summer.</p>
+<p>2025 is the odd one out: the summer bar sits 17% <em>above</em> its line, but the data also shows no extra devices that summer. That’s strange, because the Costa del Sol had a record August in 2025. It looks like a quirk in the data rather than an empty Marbella (see the caveats below), so I don’t read much into 2025. Summer 2026 has no line yet, because October to December isn’t published, but its bar is already about 19% below spring.</p>
+<p><strong>San Sebastián: the town that copes.</strong> It takes almost as big a crowd as Marbella, about 23% more devices, yet most blue bars reach their lines: <strong>3% above expected</strong> in a typical summer. Maybe its network has more spare room, or the visitors spread out more. That’s a question for another day.</p>
+<p>Its bars jump around more because fewer tests are run there. The deep dip in 2025 is real but overstated: a handful of very busy testers weigh heavily on the average. Counted more fairly, with each device or each tile counting once, it’s a 15–26% dip, in a summer when, as in Marbella, the data oddly shows no extra devices. That same summer, MasOrange was switching off the MásMóvil mobile network and moving customers onto Orange’s. That’s a big change in the Basque Country, where Euskaltel (part of MasOrange) provides over half of all mobile and fibre services.</p>
+<div class="pullquote">
+<p>A bigger crowd doesn’t automatically mean a slower network.</p>
+</div>
+<p>What matters is <strong>how much spare room</strong> each town’s network has when the crowd arrives.</p>
+<div class="band o3">
+<p><span class="num">03</span> <span class="kicker">The small print</span></p>
+<section id="what-to-be-careful-about" class="level2">
+<h2 class="anchored" data-anchor-id="what-to-be-careful-about">What to be careful about</h2>
+<p>The pattern is real, but the data has quirks worth knowing.</p>
+<p>One reassurance first: I re-ran every summer <strong>three ways</strong>, weighting speeds by tests, by devices and by the median tile. Madrid comes out faster and Marbella slower in a typical summer, whichever way you count.</p>
+</section>
+</div>
+<div class="quirks">
+  <div class="quirk"><b>🤖 Robots</b><p>Two Madrid tiles ran 4,000 to 9,700 tests a quarter from just 3 to 25 devices, mostly at over 500 Mbps: automatic test rigs. In some quarters they were half of all Madrid tests, so I left out any tile with more than 100 tests per device (a normal tile has 1 to 3). The same rule caught a smaller tester in San Sebastián, which slips back in just under the limit in summer 2025.</p></div>
+  <div class="quirk"><b>📅 Quarters, not months</b><p>The open data comes in quarters, so August is averaged with July and September. The real August squeeze is probably sharper than these numbers show.</p></div>
+  <div class="quirk"><b>🔍 Small towns, small samples</b><p>Marbella and San Sebastián log only about 400 to 1,300 tests a quarter. A few heavy-testing tiles can swing a whole quarter: San Sebastián's 44% drop in 2025 shrinks to 15–26% when each device or tile counts once.</p></div>
+  <div class="quirk"><b>😤 People test when it's slow</b><p>A speed test is often run because the connection feels bad, so the data leans towards frustrated users. That bias should push all three towns in a similar direction, though.</p></div>
+  <div class="quirk"><b>❓ Summer 2025 is odd</b><p>In every other year, Marbella and San Sebastián gain 16% to 57% more devices in summer. In 2025 neither gains any, despite a record August on the Costa del Sol. That points to a change in who was running Speedtest, not a missing crowd. The crowd is back in the 2026 data.</p></div>
+</div>
+<div class="band o4">
+<p><span class="num">04</span> <span class="kicker">Why it matters</span></p>
+<section id="phones-are-a-live-census" class="level2">
+<h2 class="anchored" data-anchor-id="phones-are-a-live-census">Phones are a live census</h2>
+<p>Phones show where people are, season by season, almost in real time. Spain’s national statistics office (INE) already uses aggregated mobile operator data to track tourists. A town like Marbella effectively has <strong>two populations</strong>, a winter one and a summer one, and every network, water pipe and health centre has to serve the bigger one.</p>
+<p>The network is also more than a convenience. It’s how a bank transfer goes through, how a taxi finds you, and how an emergency alert reaches you. A network that slows down when the crowd arrives is a small annoyance on a beach day. During a flood or a heatwave, it could matter a lot more. That’s the subject of a future article.</p>
+</section>
+</div>
+<div class="next-steps">
+  <div class="ns-head">Next steps for this piece</div>
+  <ul>
+    <li>Add <b>Sevilla</b> and <b>Tarifa</b>, to see whether the Marbella pattern holds across Andalucía</li>
+    <li>Use exact town boundaries instead of rough boxes</li>
+    <li>Look at home broadband too: many summer visitors in Marbella stay in second homes on fibre</li>
+  </ul>
+</div>
+<div class="sources-note">
+<p><strong>Data:</strong> Speedtest by Ookla Global Fixed and Mobile Network Performance Maps, licensed CC BY-NC-SA 4.0. Analysis in R. Charts by the author, shared under the same licence.</p>
+</div>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/deanodoesdata\.net\/");
+      const newWindowLabel = "(opens in a new tab)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+            describeNewWindow(link);
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+</div> <!-- /content -->
+
+
+
+
+<script src="../../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>
