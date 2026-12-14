@@ -1,0 +1,158 @@
+---
+title: "Summer Mobile Vibes"
+subtitle: "What happens to your signal when Spain goes on holiday? Seven summers of speed tests in Madrid, Marbella and San Sebastián."
+author: "Dean Shaddick"
+date: 2026-12-11
+categories: ["Data", "Mobile networks", "R"]
+description: "As Madrid empties and the coast fills up, does the mobile network notice? Seven summers of open Speedtest data."
+body-classes: theme-lagoon
+image: thumbnail.png
+read: "7 min"
+level: "All"
+---
+
+::: {.meta-strip}
+[⏱ 7 min read]{} [Made with R]{}
+:::
+
+Every August, as the temperature soars, **Madrid empties**. The shutters come down, the traffic thins, and a good part of the city heads for the coast. I live in Marbella, so I can vouch for this.
+
+People take their phones with them, and phones lean on the mobile network. So I asked a simple question: **does the summer migration show up in the network?** When a town fills up, does its mobile signal slow down? And does the city everyone left behind speed up?
+
+The short answer, from seven summers of open speed-test data: **Madrid's network gets faster every summer, and Marbella's usually gets slower.**
+
+To avoid cherry-picking my own town, I compared three places with three very different summers:
+
+```{=html}
+<div class="towns">
+  <div class="town t-madrid"><div class="t-ico">🏙️</div><div class="t-name">Madrid</div><div class="t-mood">The city people leave</div></div>
+  <div class="town t-marbella"><div class="t-ico">🏖️</div><div class="t-name">Marbella</div><div class="t-mood">The sunny south they head for</div></div>
+  <div class="town t-sanse"><div class="t-ico">🌊</div><div class="t-name">San Sebastián</div><div class="t-mood">The cooler escape in the north</div></div>
+</div>
+```
+
+::: {.band .o1}
+[01]{.num} [The data]{.kicker}
+
+## Millions of taps on "Go"
+
+Every time someone taps **Go** on the Speedtest app, the result is logged with its location. Ookla, the company behind the app, publishes the totals for free as open data.
+
+The world is cut into a grid of tiles about **610 metres across**, a few city blocks each. For every tile and every quarter since 2019, the data gives:
+
+- average **download** and **upload** speed
+- average **latency** (the delay before data starts to arrive)
+- how many **tests** were run, and on how many **devices**
+
+I kept the mobile tiles inside each town from 2019 to 2026: roughly **1,600 tiles in Madrid, 180 in Marbella and 150 in San Sebastián**.
+
+One thing to know about the speeds: each tile gives an average, and I average those again, weighted by tests. That runs higher than the medians Ookla quotes in its own reports. Ookla put the whole Comunidad de Madrid at about 89 Mbps in the first half of 2025, for example, well below my figures for the city. So the speeds here are best read **against each other**, summer against expected, not against other sources.
+:::
+
+::: {.band .o2}
+[02]{.num} [The baseline]{.kicker}
+
+## What should summer look like?
+
+Networks get faster every year as 5G rolls out. Marbella's average download speed went from about **40 Mbps in 2019 to over 200 Mbps** by the second half of 2025. So comparing this August with last August would mostly measure new masts, not crowds.
+
+Instead, each summer is compared with **its own expected value**: the average of the quarter before it (April to June) and the quarter after it (October to December). The yearly upgrade cancels out, and what's left is the summer effect.
+
+::: {.formula}
+Expected = (**spring** + **autumn**) ÷ 2
+:::
+
+It's the same idea as expected versus actual in betting: you can only call a result surprising once you know what was expected.
+
+I looked at two numbers:
+
+- **Busyness:** how many more (or fewer) devices were active in summer than expected
+- **Speed:** how much faster (or slower) downloads were than expected
+:::
+
+```{=html}
+<div class="chart-card">
+  <img src="expected-summer.png" alt="Bar chart for Marbella 2024: Q2 110 Mbps, Q4 144 Mbps, so the expected summer is 127 Mbps, but the actual summer was 100 Mbps, 21% below expected.">
+  <div class="cc-cap">Marbella, 2024: summer should have been about 127 Mbps. It came in at 100, 21% short.</div>
+</div>
+```
+
+## Three towns, three summers
+
+Each town has its own summer personality, and the network shows it. The chart below shows the download speed in every quarter since 2019, with the summers in colour. The short black line on each summer bar is its expected value. **If a summer bar stops below its line, that summer was slower than expected.**
+
+```{=html}
+<div class="chart-card">
+  <img src="summers-by-quarter.png" alt="Quarterly download speeds for Madrid, Marbella and San Sebastián from 2019 to 2026, with summer bars in colour and a black line marking each expected summer.">
+  <div class="cc-cap">Summer bars in colour, expected summer as a black line.</div>
+</div>
+<div class="towns">
+  <div class="town t-madrid"><div class="t-name">Madrid</div><div class="t-mood">Breathes out</div>
+    <div class="t-stats"><div><span class="t-num">−11%</span><span class="t-lab">devices</span></div><div><span class="t-num">+7%</span><span class="t-lab">speed</span></div></div></div>
+  <div class="town t-marbella"><div class="t-name">Marbella</div><div class="t-mood">Strains</div>
+    <div class="t-stats"><div><span class="t-num">+27%</span><span class="t-lab">devices</span></div><div><span class="t-num">−15%</span><span class="t-lab">speed</span></div></div></div>
+  <div class="town t-sanse"><div class="t-name">San Sebastián</div><div class="t-mood">Copes</div>
+    <div class="t-stats"><div><span class="t-num">+23%</span><span class="t-lab">devices</span></div><div><span class="t-num">+3%</span><span class="t-lab">speed</span></div></div></div>
+</div>
+```
+
+**Madrid: the city that breathes out.** Every crimson bar pokes just above its black line: downloads were faster than expected in **all seven summers**, by about 7% in a typical summer. About 11% fewer devices are active in summer, and fewer people sharing the masts means more speed for those who stay.
+
+**Marbella: the town that strains.** About 27% more devices arrive in a typical summer, and most orange bars fall short of their lines, most clearly in 2022 and 2024. Speeds came in below expected in **five of seven summers**, by about 15% in a typical summer.
+
+2025 is the odd one out: the summer bar sits 17% *above* its line, but the data also shows no extra devices that summer. That's strange, because the Costa del Sol had a record August in 2025. It looks like a quirk in the data rather than an empty Marbella (see the caveats below), so I don't read much into 2025. Summer 2026 has no line yet, because October to December isn't published, but its bar is already about 19% below spring.
+
+**San Sebastián: the town that copes.** It takes almost as big a crowd as Marbella, about 23% more devices, yet most blue bars reach their lines: **3% above expected** in a typical summer. Maybe its network has more spare room, or the visitors spread out more. That's a question for another day.
+
+Its bars jump around more because fewer tests are run there. The deep dip in 2025 is real but overstated: a handful of very busy testers weigh heavily on the average. Counted more fairly, with each device or each tile counting once, it's a 15–26% dip, in a summer when, as in Marbella, the data oddly shows no extra devices. That same summer, MasOrange was switching off the MásMóvil mobile network and moving customers onto Orange's. That's a big change in the Basque Country, where Euskaltel (part of MasOrange) provides over half of all mobile and fibre services.
+
+::: {.pullquote}
+A bigger crowd doesn't automatically mean a slower network.
+:::
+
+What matters is **how much spare room** each town's network has when the crowd arrives.
+
+::: {.band .o3}
+[03]{.num} [The small print]{.kicker}
+
+## What to be careful about
+
+The pattern is real, but the data has quirks worth knowing.
+
+One reassurance first: I re-ran every summer **three ways**, weighting speeds by tests, by devices and by the median tile. Madrid comes out faster and Marbella slower in a typical summer, whichever way you count.
+:::
+
+```{=html}
+<div class="quirks">
+  <div class="quirk"><b>🤖 Robots</b><p>Two Madrid tiles ran 4,000 to 9,700 tests a quarter from just 3 to 25 devices, mostly at over 500 Mbps: automatic test rigs. In some quarters they were half of all Madrid tests, so I left out any tile with more than 100 tests per device (a normal tile has 1 to 3). The same rule caught a smaller tester in San Sebastián, which slips back in just under the limit in summer 2025.</p></div>
+  <div class="quirk"><b>📅 Quarters, not months</b><p>The open data comes in quarters, so August is averaged with July and September. The real August squeeze is probably sharper than these numbers show.</p></div>
+  <div class="quirk"><b>🔍 Small towns, small samples</b><p>Marbella and San Sebastián log only about 400 to 1,300 tests a quarter. A few heavy-testing tiles can swing a whole quarter: San Sebastián's 44% drop in 2025 shrinks to 15–26% when each device or tile counts once.</p></div>
+  <div class="quirk"><b>😤 People test when it's slow</b><p>A speed test is often run because the connection feels bad, so the data leans towards frustrated users. That bias should push all three towns in a similar direction, though.</p></div>
+  <div class="quirk"><b>❓ Summer 2025 is odd</b><p>In every other year, Marbella and San Sebastián gain 16% to 57% more devices in summer. In 2025 neither gains any, despite a record August on the Costa del Sol. That points to a change in who was running Speedtest, not a missing crowd. The crowd is back in the 2026 data.</p></div>
+</div>
+```
+
+::: {.band .o4}
+[04]{.num} [Why it matters]{.kicker}
+
+## Phones are a live census
+
+Phones show where people are, season by season, almost in real time. Spain's national statistics office (INE) already uses aggregated mobile operator data to track tourists. A town like Marbella effectively has **two populations**, a winter one and a summer one, and every network, water pipe and health centre has to serve the bigger one.
+
+The network is also more than a convenience. It's how a bank transfer goes through, how a taxi finds you, and how an emergency alert reaches you. A network that slows down when the crowd arrives is a small annoyance on a beach day. During a flood or a heatwave, it could matter a lot more. That's the subject of a future article.
+:::
+
+```{=html}
+<div class="next-steps">
+  <div class="ns-head">Next steps for this piece</div>
+  <ul>
+    <li>Add <b>Sevilla</b> and <b>Tarifa</b>, to see whether the Marbella pattern holds across Andalucía</li>
+    <li>Use exact town boundaries instead of rough boxes</li>
+    <li>Look at home broadband too: many summer visitors in Marbella stay in second homes on fibre</li>
+  </ul>
+</div>
+```
+
+::: {.sources-note}
+**Data:** Speedtest by Ookla Global Fixed and Mobile Network Performance Maps, licensed CC BY-NC-SA 4.0. Analysis in R. Charts by the author, shared under the same licence.
+:::

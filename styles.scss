@@ -589,3 +589,44 @@ body.theme-lagoon .meta-strip span { color: #0B3A4A; }
 @media (max-width: 600px) { .pullquote.long { font-size: 1.15rem; } }
 /* centre every value in odds tables */
 .odds-table th, .odds-table td, .odds-table td:first-child { text-align: center !important; }
+
+/* =========================================================
+   OTHER STUFF · extra lagoon components (Summer Mobile Vibes)
+   ========================================================= */
+body.theme-lagoon .formula { background: linear-gradient(135deg, #0B3A4A, #0E5E70); }
+body.theme-lagoon .formula strong, body.theme-lagoon .formula b { color: #FBD9A6; }
+
+/* charts framed in white cards so they sit nicely on the page */
+.chart-card { background: #FFFFFF; border-radius: 20px; padding: 1rem; margin: 2rem 0 2.4rem;
+  box-shadow: 0 1px 0 rgba(14,47,58,.04), 0 14px 34px -20px rgba(11,58,74,.5); }
+.chart-card img { width: 100%; display: block; border-radius: 10px; }
+.chart-card .cc-cap { font-size: .88rem; color: var(--muted); text-align: center; margin-top: .6rem; }
+
+/* three summer personalities */
+.towns { display: grid; grid-template-columns: repeat(3, 1fr); gap: .9rem; margin: 2rem 0 2.4rem; }
+.town { background: #FFFFFF; border-radius: 18px; padding: 1.1rem 1.1rem 1rem; text-align: center; position: relative; overflow: hidden;
+  box-shadow: 0 1px 0 rgba(14,47,58,.04), 0 12px 30px -18px rgba(11,58,74,.45); }
+.town::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 6px; background: var(--town); }
+.t-ico { font-size: 1.8rem; line-height: 1; }
+.t-name { font-family: "Bitter", serif; font-weight: 800; font-size: 1.3rem; color: var(--ink); margin-top: .3rem; }
+.t-mood { font-family: "Barlow Condensed", sans-serif; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: .9rem; color: var(--town); }
+.t-stats { display: flex; justify-content: center; gap: 1.2rem; margin: .7rem 0 .2rem; }
+.t-stats div { display: flex; flex-direction: column; }
+.t-num { font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: 1.9rem; line-height: 1; color: var(--ink); }
+.t-lab { font-size: .75rem; color: var(--muted); }
+.t-madrid { --town: #A6192E; } .t-marbella { --town: #E8833A; } .t-sanse { --town: #0067B1; }
+
+/* caveat list as compact cards */
+.quirks { display: grid; grid-template-columns: repeat(2, 1fr); gap: .8rem; margin: 1.6rem 0 2.2rem; }
+.quirk { background: #FFFFFF; border-radius: 16px; padding: .9rem 1rem; box-shadow: 0 10px 26px -18px rgba(11,58,74,.45); border-left: 5px solid #1B98A8; }
+.quirk b { color: var(--ink); }
+.quirk p { margin: .25rem 0 0; font-size: .92rem; color: var(--muted); line-height: 1.5; }
+
+/* next steps */
+.next-steps { border-radius: 18px; padding: 1.1rem 1.4rem .7rem; margin: 2rem 0; border: 2px solid transparent;
+  background: linear-gradient(#FFFFFF, #FFFFFF) padding-box, var(--b-edge) border-box; }
+.next-steps .ns-head { font-family: "Barlow Condensed", sans-serif; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: #0E6A7C; }
+.next-steps ul { margin: .4rem 0 .3rem; }
+
+@media (max-width: 760px) { .towns, .quirks { grid-template-columns: 1fr; } }
+.quirk:last-child:nth-child(odd) { grid-column: 1 / -1; }
