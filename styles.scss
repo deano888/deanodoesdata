@@ -630,3 +630,40 @@ body.theme-lagoon .formula strong, body.theme-lagoon .formula b { color: #FBD9A6
 
 @media (max-width: 760px) { .towns, .quirks { grid-template-columns: 1fr; } }
 .quirk:last-child:nth-child(odd) { grid-column: 1 / -1; }
+
+/* =========================================================
+   SPORTS · "Werkself" band (matches the Leverkusen Streamlit app:
+   navy, Leverkusen red and trophy gold)
+   ========================================================= */
+.band.werkself {
+  color: #E6E6F2;
+  background: radial-gradient(circle at 90% 0%, rgba(210,5,21,.45), transparent 55%),
+              radial-gradient(circle at 0% 100%, rgba(255,200,0,.14), transparent 50%), #0E0E1C;
+  &::before { background: linear-gradient(90deg, #D20515, #FFC800); }
+  h2 { color: #FFFFFF; }
+  .num { color: #FFC800; }
+  .kicker { background: #D20515; color: #FFFFFF; }
+  strong { color: #FFC800; }
+}
+/* season scoreline: 34 · 28 · 6 · 0 · 90 */
+.season-line { display: grid; grid-template-columns: repeat(5, 1fr); gap: .6rem; margin: 1.3rem 0 .6rem; }
+.season-line > div { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1); border-radius: 14px; padding: .7rem .3rem; text-align: center; }
+.sl-num { display: block; font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: 2.4rem; line-height: 1; color: #FFFFFF; }
+.sl-num.zero { color: #D20515; text-shadow: 0 0 18px rgba(210,5,21,.8); }
+.sl-num.gold { color: #FFC800; }
+.sl-lab { display: block; font-size: .78rem; opacity: .8; margin-top: .25rem; text-transform: uppercase; letter-spacing: .08em; font-family: "Barlow Condensed", sans-serif; }
+/* 34 little results dots */
+.results-dots { display: flex; flex-wrap: wrap; gap: 5px; justify-content: center; margin: .8rem 0 .2rem; }
+.results-dots span { width: 14px; height: 14px; border-radius: 50%; background: #FFC800; }
+.results-dots span.d { background: #6C6C88; }
+.rd-cap { text-align: center; font-size: .8rem; opacity: .75; }
+/* app call-to-action card */
+.app-card { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+  border-radius: 20px; padding: 1.3rem 1.6rem; margin: 2rem 0; color: #FFFFFF;
+  background: linear-gradient(120deg, #0E0E1C 0%, #2A0A12 55%, #D20515 130%); }
+.app-card .ac-title { font-family: "Bitter", serif; font-weight: 800; font-size: 1.35rem; color: #FFFFFF; }
+.app-card .ac-sub { font-size: .92rem; opacity: .85; }
+.app-card a.ac-btn { background: #FFC800; color: #0E0E1C !important; text-decoration: none !important; font-family: "Barlow Condensed", sans-serif;
+  font-weight: 800; letter-spacing: .08em; text-transform: uppercase; padding: .6rem 1.4rem; border-radius: 999px; white-space: nowrap; }
+@media (max-width: 600px) { .season-line { grid-template-columns: repeat(3, 1fr); } }
+.rd-cap { margin-bottom: 1.2rem; }

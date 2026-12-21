@@ -1,0 +1,50 @@
+---
+title: "Leverkusen: The Unbeatables"
+subtitle: "34 games, 0 defeats. A fun little app built on StatsBomb's free data from Bayer Leverkusen's historic 2023/24 season."
+author: "Dean Shaddick"
+date: 2026-12-20
+categories: ["Sports Betting", "Football", "App"]
+description: "An interactive app about Bayer Leverkusen's unbeaten 2023/24 Bundesliga season, built on StatsBomb's free event data."
+image: thumbnail.png
+read: "1 min"
+level: "All"
+---
+
+::: {.meta-strip}
+[⏱ 1 min read]{} [Interactive app]{}
+:::
+
+::: {.band .werkself}
+[01]{.num} [The unbeaten season]{.kicker}
+
+## History in the making!
+
+Back in the 2023/24 German Bundesliga season, **Bayer Leverkusen** went all **34 games unbeaten** on the way to the title. In over 60 years of Bundesliga football, no team had ever done that before.
+
+```{=html}
+<div class="season-line">
+  <div><span class="sl-num">34</span><span class="sl-lab">Played</span></div>
+  <div><span class="sl-num">28</span><span class="sl-lab">Won</span></div>
+  <div><span class="sl-num">6</span><span class="sl-lab">Drawn</span></div>
+  <div><span class="sl-num zero">0</span><span class="sl-lab">Lost</span></div>
+  <div><span class="sl-num gold">90</span><span class="sl-lab">Points</span></div>
+</div>
+<div class="results-dots"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span class="d"></span><span class="d"></span><span class="d"></span><span class="d"></span><span class="d"></span><span class="d"></span></div>
+<div class="rd-cap">34 league games: 28 wins in gold, 6 draws in grey. Look for a red one. (There isn't one.)</div>
+```
+
+To celebrate, **StatsBomb** generously released fine-grained data for all 34 of those matches: thousands of events per game, plus "360" freeze-frames showing where every visible player was standing.
+
+I couldn't resist. So, by combining that data, my human analytical logic and some AI-generated commentary, I had some fun producing this entertaining app.
+:::
+
+```{=html}
+<div class="app-card">
+  <div><div class="ac-title">Bundesliga 2023/24 · The Unbeaten Season</div><div class="ac-sub">An interactive app built with Python and Streamlit</div></div>
+  <a class="ac-btn" href="https://leverkusen-unbeaten-app.streamlit.app/" target="_blank">Open the app →</a>
+</div>
+```
+
+::: {.sources-note}
+**Data:** StatsBomb (Hudl) free event and 360 data, Bayer Leverkusen 2023/24 Bundesliga season. The app may take a few seconds to wake up if nobody has visited it recently.
+:::
