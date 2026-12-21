@@ -1,9 +1,9 @@
 [
   {
-    "listing": "/sports-betting/index.html",
+    "listing": "/other_stuff/index.html",
     "items": [
-      "/sports-betting/benchmarking-sports-odds/index.html",
-      "/sports-betting/gambling-foundations/index.html"
+      "/other_stuff/summer-mobile-vibes/index.html",
+      "/other_stuff/pacific-dataviz-2026/index.html"
     ]
   },
   {
@@ -13,10 +13,11 @@
     ]
   },
   {
-    "listing": "/other_stuff/index.html",
+    "listing": "/sports-betting/index.html",
     "items": [
-      "/other_stuff/summer-mobile-vibes/index.html",
-      "/other_stuff/pacific-dataviz-2026/index.html"
+      "/sports-betting/leverkusen-unbeaten/index.html",
+      "/sports-betting/benchmarking-sports-odds/index.html",
+      "/sports-betting/gambling-foundations/index.html"
     ]
   }
 ]
