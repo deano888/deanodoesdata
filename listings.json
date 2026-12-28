@@ -1,5 +1,11 @@
 [
   {
+    "listing": "/energy/index.html",
+    "items": [
+      "/energy/brief-history-of-energy/index.html"
+    ]
+  },
+  {
     "listing": "/other_stuff/index.html",
     "items": [
       "/other_stuff/summer-mobile-vibes/index.html",
@@ -7,14 +13,9 @@
     ]
   },
   {
-    "listing": "/energy/index.html",
-    "items": [
-      "/energy/brief-history-of-energy/index.html"
-    ]
-  },
-  {
     "listing": "/sports-betting/index.html",
     "items": [
+      "/sports-betting/benchmarking-football/index.html",
       "/sports-betting/leverkusen-unbeaten/index.html",
       "/sports-betting/benchmarking-sports-odds/index.html",
       "/sports-betting/gambling-foundations/index.html"
