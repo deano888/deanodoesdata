@@ -667,3 +667,22 @@ body.theme-lagoon .formula strong, body.theme-lagoon .formula b { color: #FBD9A6
   font-weight: 800; letter-spacing: .08em; text-transform: uppercase; padding: .6rem 1.4rem; border-radius: 999px; white-space: nowrap; }
 @media (max-width: 600px) { .season-line { grid-template-columns: repeat(3, 1fr); } }
 .rd-cap { margin-bottom: 1.2rem; }
+
+/* =========================================================
+   SPORTS · Benchmarking Football
+   ========================================================= */
+.odds-table.light td:nth-child(2) { color: #3B5BDB; font-weight: 800; font-family: "Barlow Condensed", sans-serif; font-size: 1.15rem; }
+.odds-table.light td:last-child { font-family: inherit; font-size: inherit; }
+.table-note { text-align: center; font-size: .85rem; color: var(--muted); margin: -.4rem 0 2rem; }
+.chart-dark { margin: 2rem 0 2.4rem; }
+.chart-dark img { width: 100%; display: block; border-radius: 18px; box-shadow: 0 22px 46px -24px rgba(20,11,46,.75); }
+/* the Goldilocks zone for data */
+.goldilocks { display: grid; grid-template-columns: repeat(3, 1fr); gap: .8rem; margin: 1.4rem 0 .6rem; }
+.goldilocks > div { background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.14); border-radius: 16px; padding: .9rem .8rem; text-align: center; }
+.goldilocks > div.just { background: rgba(255,143,209,.16); border-color: var(--b3-acc); }
+.gl-ico { font-size: 1.6rem; line-height: 1; }
+.gl-name { display: block; font-family: "Barlow Condensed", sans-serif; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; margin-top: .35rem; }
+.gl-txt { display: block; font-size: .84rem; opacity: .85; margin-top: .2rem; line-height: 1.4; }
+@media (max-width: 600px) { .goldilocks { grid-template-columns: 1fr; } }
+.pullquote.one-line { max-width: none; font-size: clamp(1.1rem, 2.4vw, 1.6rem); white-space: nowrap; }
+@media (max-width: 600px) { .pullquote.one-line { white-space: normal; } }

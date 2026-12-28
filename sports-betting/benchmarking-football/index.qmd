@@ -1,0 +1,107 @@
+---
+title: "Benchmarking Sports: Football"
+subtitle: "How many goals is normal? It depends where, and when, you look."
+author: "Dean Shaddick"
+date: 2026-12-28
+categories: ["Sports Betting", "Benchmarking", "R"]
+description: "Eight European leagues, 75 years of goals and one lesson about choosing your data."
+image: thumbnail.png
+lang: en-GB
+read: "3 min"
+level: "All"
+resources:
+  - benchmarking_football.R
+---
+
+::: {.meta-strip}
+[⏱ 3 min read]{} [Level: All]{} [Made with R]{}
+:::
+
+Football is all about goals, so they're a natural place to start learning about baseline values. In other words: **what does "normal" look like?**
+
+::: {.band .sand}
+[01]{.num} [The baseline]{.kicker}
+
+## Every league has its own personality
+
+In the last five full seasons, fans of the German **Bundesliga** and the Dutch **Eredivisie** have enjoyed more than 3 goals per game. Spare a thought for supporters in Spain's **Segunda**, who have had to make do with 2.37.
+:::
+
+::: {.odds-table .light}
+| League                 | Average goals | 0 goals | 1–3 goals | 4+ goals |
+|:-----------------------|:-------------:|:-------:|:---------:|:--------:|
+| Germany Bundesliga     | 3.18          | 5.1%    | 54.1%     | 40.8%    |
+| Netherlands Eredivisie | 3.06          | 5.0%    | 57.6%     | 37.3%    |
+| England Premier League | 2.93          | 5.2%    | 60.6%     | 34.2%    |
+| France Ligue 1         | 2.82          | 6.9%    | 61.7%     | 31.5%    |
+| Italy Serie A          | 2.61          | 7.2%    | 66.6%     | 26.3%    |
+| Spain Primera          | 2.59          | 7.2%    | 67.8%     | 25.0%    |
+| England Championship   | 2.54          | 7.4%    | 68.3%     | 24.2%    |
+| Spain Segunda          | 2.37          | 10.5%   | 66.9%     | 22.6%    |
+:::
+
+::: {.table-note}
+Seasons 2021/22 to 2025/26: 15,508 matches. Some rows don't add up to exactly 100% because of rounding.
+:::
+
+::: {.band .sea}
+[02]{.num} [The spread]{.kicker}
+
+## Look past the average
+
+An average gives us a good general idea of what's happening in a league. To really understand it, we should also look at the **distribution**: how often do we get a goal fest, and how often do we get nothing at all?
+
+That's what the other three columns show, and the difference is huge. **About 41% of Bundesliga games finished with 4 or more goals, against only 23% in the Segunda.** And if you can't stand a 0-0, the Segunda serves one up about twice as often as the Bundesliga.
+:::
+
+::: {.band .coral}
+[03]{.num} [The history]{.kicker}
+
+## Personalities can change
+
+Leagues have their own character, but it isn't fixed. Take three of Europe's top leagues back to 1950, and you'll see that a lot has changed!
+:::
+
+::: {.chart-dark}
+![](goals_since_1950_dark_seasons.png){fig-alt="Line graph of average goals per game by season since 1950. Spain falls from 4.33 to 2.69 and England from 3.06 to 2.75. Germany starts at 3.57 in 1963/64 and ends at 3.24."}
+:::
+
+**🇪🇸 Spain** had the wildest ride. The Primera averaged **4.33 goals per game** in 1950/51, and by 1972/73 that had halved to 2.14. It has recovered a little since, to 2.69 in 2025/26.
+
+**🏴󠁧󠁢󠁥󠁮󠁧󠁿 England** had its own big drop in the 1960s, from 3.73 to 2.36 in just ten years.
+
+**🇩🇪 Germany** held out much longer. The Bundesliga only began in 1963/64, and the goals kept flowing until the mid-1980s before they dried up there too.
+
+Since the 1990s, goals have crept back up in England and Germany, while Spain has stayed roughly where it was. Then there's that Premier League spike in 2023/24: **3.28 goals per game**, the most in England's top flight since 1964/65.
+
+## So what happened?
+
+**Tactics** are the most likely cause. When a team wins by defending well, others soon copy it. Rule changes are the obvious alternative, but none of the big ones lines up with these falls. And sometimes a group of special players can lift a league for a few years.
+
+::: {.pullquote .one-line}
+The data you choose shapes the answer you get.
+:::
+
+## Why does this matter?
+
+Imagine using Spain's 1950s numbers to describe the Primera today: you'd expect about one goal too many in every game. But if you only used the Premier League's 2023/24 season, you'd think 3.28 goals was normal, and a year later it was back down to 2.93.
+
+```{=html}
+<div class="band coral" style="padding-top:1.6rem">
+  <div class="goldilocks">
+    <div><div class="gl-ico">🤏</div><span class="gl-name">Too little</span><span class="gl-txt">One season can fool you, like the Premier League's 3.28 in 2023/24.</span></div>
+    <div class="just"><div class="gl-ico">🎯</div><span class="gl-name">Just right</span><span class="gl-txt">Recent enough to be relevant, big enough to be reliable.</span></div>
+    <div><div class="gl-ico">🦖</div><span class="gl-name">Too old</span><span class="gl-txt">Spain's 1950s goal-fests describe a different game.</span></div>
+  </div>
+</div>
+```
+
+Too little data may not be enough to draw reliable conclusions. Lots of outdated data can't be trusted either. The sweet spot is somewhere in between, so **choose your data carefully!**
+
+::: {.safer-gambling}
+**Please gamble responsibly.** [BeGambleAware](https://www.begambleaware.org/){target="_blank"} (UK) · [Jugar Bien](https://www.jugarbien.es/){target="_blank"} (Spain)
+:::
+
+::: {.sources-note}
+**Data:** [football-data.co.uk](https://football-data.co.uk/data.php){target="_blank"} and [engsoccerdata](https://github.com/jalapic/engsoccerdata){target="_blank"} by James Curley. **Code:** [download the R script](benchmarking_football.R).
+:::
