@@ -46,7 +46,7 @@
     "href": "sports-betting/benchmarking-football/index.html",
     "title": "Benchmarking Sports: Football",
     "section": "",
-    "text": "⏱ 3 min read Level: All Made with R\nFootball is all about goals, so they’re a natural place to start learning about baseline values. In other words: what does “normal” look like?\n🇪🇸 Spain had the wildest ride. The Primera averaged 4.33 goals per game in 1950/51, and by 1972/73 that had halved to 2.14. It has recovered a little since, to 2.69 in 2025/26.\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 England had its own big drop in the 1960s, from 3.73 to 2.36 in just ten years.\n🇩🇪 Germany held out much longer. The Bundesliga only began in 1963/64, and the goals kept flowing until the mid-1980s before they dried up there too.\nSince the 1990s, goals have crept back up in England and Germany, while Spain has stayed roughly where it was. Then there’s that Premier League spike in 2023/24: 3.28 goals per game, the most in England’s top flight since 1964/65."
+    "text": "⏱ 3 min read Level: All Made with R\nFootball is all about goals, so they’re a natural place to start learning about baseline values. In other words: what does “normal” look like?\nSpain had the wildest ride. The Primera averaged 4.33 goals per game in 1950/51, and by 1972/73 that had halved to 2.14. It has recovered a little since, to 2.69 in 2025/26.\nEngland had its own big drop in the 1960s, from 3.73 to 2.36 in just ten years.\nGermany held out much longer. The Bundesliga only began in 1963/64, and the goals kept flowing until the mid-1980s before they dried up there too.\nSince the 1990s, goals have crept back up in England and Germany, while Spain has stayed roughly where it was. Then there’s that Premier League spike in 2023/24: 3.28 goals per game, the most in England’s top flight since 1964/65."
   },
   {
     "objectID": "sports-betting/benchmarking-football/index.html#every-league-has-its-own-personality",
@@ -179,21 +179,7 @@
     "href": "about.html",
     "title": "About",
     "section": "",
-    "text": "I’m Dean. I’m a data analyst with more than 25 years in the world of sports and gaming, and this is my space to share my work. I use it to learn new skills, organise my projects and have some fun with data."
-  },
-  {
-    "objectID": "about.html#how-i-look-at-things",
-    "href": "about.html#how-i-look-at-things",
-    "title": "About",
-    "section": "How I look at things",
-    "text": "How I look at things\nWhatever the subject, I keep coming back to the same questions:\n\nWhat’s normal? You can’t call something surprising until you know what to expect.\nWhat changed? And is it a real change, or just luck or a quirk in the data?\nWhy did it change? This is where it gets interesting, and where the useful answers are.\nSo what? What could someone do differently now?\n\nFor example, when I looked at mobile networks in summer, Marbella and San Sebastián both filled up with visitors, but only Marbella tended to slow down. What happened is a chart. Why it happened is the real story."
-  },
-  {
-    "objectID": "about.html#what-youll-find-here",
-    "href": "about.html#what-youll-find-here",
-    "title": "About",
-    "section": "What you’ll find here",
-    "text": "What you’ll find here\n\nEnergy: where our power comes from, and what it costs the planet.\nSports Betting: odds, probability and the maths behind the prices.\nOther Stuff: mobile networks, climate, health, movement, data art and anything else that makes me curious.\n\nEverything here is written to be simple, curious and (hopefully) a little bit fun. If something makes you think, or you spot a mistake, say Hi on LinkedIn."
+    "text": "I'm Dean. I'm a data analyst with more than 25 years in the world of sports and gaming, and this is my space to share my work. I use it to learn new skills, organise my projects and have some fun with data.\n\n\nEffective business intelligence doesn’t stop at what changed.It finds out why.\n\nHow I look at things\nWhatever the subject, I keep coming back to the same four questions:\n\n  01What's normal?You can't call something surprising until you know what to expect.\n  02What changed?And is it a real change, or just luck or a quirk in the data?\n  03Why did it change?This is where it gets interesting, and where the useful answers are.\n  04So what?What could someone do differently now?\n\n\n  For example, when I looked at mobile networks in summer, Marbella and San Sebastián both filled up with visitors, but only Marbella tended to slow down. What happened is a chart. Why it happened is the real story.\n\n\nWhat you'll find here\n\n  ⚡EnergyWhere our power comes from, and what it costs the planet.\n  ⚽Sports BettingOdds, probability and the maths behind the prices.\n  🌊Other StuffMobile networks, climate, health, movement, data art and anything else that makes me curious.\n\n\n\n  Everything here is written to be simple, curious and (hopefully) a little bit fun. If something makes you think, or you spot a mistake, say hi.\n  Say hi on LinkedIn →"
   },
   {
     "objectID": "energy/index.html",
