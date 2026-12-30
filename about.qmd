@@ -2,7 +2,7 @@
 title: "About"
 ---
 
-I'm Dean. I'm a data analyst with more than 25 years in the world of sports and gaming, and this is my space to learn and share my work.
+I'm Dean. I'm a data analyst with more than 25 years in the world of sports and gaming, and this is my space to share my work.
 
 I use it to learn new skills, organise my projects and have some fun with data.
 
