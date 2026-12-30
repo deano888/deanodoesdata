@@ -2,8 +2,29 @@
 title: "About"
 ---
 
-Hi, I'm Dean. I'm a data analyst, and this is my notebook in public.
+I'm Dean. I'm a data analyst with more than 25 years in the world of sports and gaming, and this is my space to learn and share my work.
 
-I use this site to learn new skills, organise my projects and have some fun with data: energy and the environment, the maths behind sports odds, and the occasional creative side project.
+I use it to learn new skills, organise my projects and have some fun with data.
 
-Everything here is written to be simple, curious and (hopefully) a little bit fun.
+::: {.pullquote}
+Effective business intelligence doesn't stop at what changed.<br>It finds out why.
+:::
+
+## How I look at things
+
+Whatever the subject, I keep coming back to the same questions:
+
+1. **What's normal?** You can't call something surprising until you know what to expect.
+2. **What changed?** And is it a real change, or just luck or a quirk in the data?
+3. **Why did it change?** This is where it gets interesting, and where the useful answers are.
+4. **So what?** What could someone do differently now?
+
+For example, when I looked at [mobile networks in summer](other_stuff/summer-mobile-vibes/index.qmd), Marbella and San Sebastián both filled up with visitors, but only Marbella tended to slow down. *What* happened is a chart. *Why* it happened is the real story.
+
+## What you'll find here
+
+- **[Energy](energy/index.qmd):** where our power comes from, and what it costs the planet.
+- **[Sports Betting](sports-betting/index.qmd):** odds, probability and the maths behind the prices.
+- **[Other Stuff](other_stuff/index.qmd):** mobile networks, climate, health, movement, data art and anything else that makes me curious.
+
+Everything here is written to be simple, curious and (hopefully) a little bit fun. If something makes you think, or you spot a mistake, say Hi on [LinkedIn](https://www.linkedin.com/in/deanoshaddick/).
