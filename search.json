@@ -179,7 +179,21 @@
     "href": "about.html",
     "title": "About",
     "section": "",
-    "text": "Hi, I’m Dean. I’m a data analyst, and this is my notebook in public.\nI use this site to learn new skills, organise my projects and have some fun with data: energy and the environment, the maths behind sports odds, and the occasional creative side project.\nEverything here is written to be simple, curious and (hopefully) a little bit fun."
+    "text": "I’m Dean. I’m a data analyst with more than 25 years in the world of sports and gaming, and this is my space to learn and share my work.\nI use it to learn new skills, organise my projects and have some fun with data."
+  },
+  {
+    "objectID": "about.html#how-i-look-at-things",
+    "href": "about.html#how-i-look-at-things",
+    "title": "About",
+    "section": "How I look at things",
+    "text": "How I look at things\nWhatever the subject, I keep coming back to the same questions:\n\nWhat’s normal? You can’t call something surprising until you know what to expect.\nWhat changed? And is it a real change, or just luck or a quirk in the data?\nWhy did it change? This is where it gets interesting, and where the useful answers are.\nSo what? What could someone do differently now?\n\nFor example, when I looked at mobile networks in summer, Marbella and San Sebastián both filled up with visitors, but only Marbella tended to slow down. What happened is a chart. Why it happened is the real story."
+  },
+  {
+    "objectID": "about.html#what-youll-find-here",
+    "href": "about.html#what-youll-find-here",
+    "title": "About",
+    "section": "What you’ll find here",
+    "text": "What you’ll find here\n\nEnergy: where our power comes from, and what it costs the planet.\nSports Betting: odds, probability and the maths behind the prices.\nOther Stuff: mobile networks, climate, health, movement, data art and anything else that makes me curious.\n\nEverything here is written to be simple, curious and (hopefully) a little bit fun. If something makes you think, or you spot a mistake, say Hi on LinkedIn."
   },
   {
     "objectID": "energy/index.html",
