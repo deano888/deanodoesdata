@@ -686,3 +686,54 @@ body.theme-lagoon .formula strong, body.theme-lagoon .formula b { color: #FBD9A6
 @media (max-width: 600px) { .goldilocks { grid-template-columns: 1fr; } }
 .pullquote.one-line { max-width: none; font-size: clamp(1.1rem, 2.4vw, 1.6rem); white-space: nowrap; }
 @media (max-width: 600px) { .pullquote.one-line { white-space: normal; } }
+/* league colour dots, matching the lines in the goals chart */
+.lg-dot { display: inline-block; width: .8rem; height: .8rem; border-radius: 50%; margin-right: .3rem; vertical-align: -.05rem; }
+.lg-dot.es { background: #FF4438; }
+.lg-dot.en { background: #FFFFFF; border: 2px solid #140B2E; }
+.lg-dot.de { background: #FFCE00; }
+
+/* =========================================================
+   ABOUT PAGE
+   ========================================================= */
+.about-hero { border-radius: 22px; padding: 1.6rem 1.8rem; margin: .5rem 0 2rem; color: #F2F0FF; font-size: 1.12rem; line-height: 1.7;
+  background: radial-gradient(circle at 92% 0%, rgba(255,224,102,.35), transparent 45%), linear-gradient(135deg, #0A9DB0, #3B5BDB 55%, #6741D9);
+  box-shadow: 0 18px 40px -24px rgba(59,91,219,.8); }
+.about-hero p { margin: 0; }
+.about-hero strong { color: #FFE066; }
+
+.about-h { font-family: "Bitter", serif; font-weight: 800; font-size: 1.6rem; margin: 2.4rem 0 .3rem; border: 0;
+  background: linear-gradient(90deg, #0A9DB0, #3B5BDB 50%, #7D2AE8); -webkit-background-clip: text; background-clip: text; color: transparent; display: inline-block; }
+.about-lead { color: #5B5878; margin-bottom: 1rem; }
+
+.questions { display: grid; grid-template-columns: repeat(4, 1fr); gap: .8rem; margin: 1rem 0 1.6rem; }
+.q { border-radius: 18px; padding: 1rem 1rem .9rem; color: #FFFFFF; position: relative; overflow: hidden; }
+.q .q-num { font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: 2.4rem; line-height: 1; color: var(--qa); }
+.q .q-title { font-family: "Bitter", serif; font-weight: 800; font-size: 1.15rem; margin: .35rem 0 .3rem; color: #FFFFFF; }
+.q p { margin: 0; font-size: .9rem; line-height: 1.45; opacity: .92; }
+.q1 { background: linear-gradient(135deg, #0A9DB0, #1C6FC4); --qa: #A7F3E4; }
+.q2 { background: linear-gradient(135deg, #3B5BDB, #6741D9); --qa: #FFE066; }
+.q3 { background: linear-gradient(135deg, #6741D9, #7D2AE8); --qa: #FF8FD1; }
+.q4 { background: linear-gradient(135deg, #2C1A66, #140A33); --qa: #FFC93C; }
+
+.about-example { border-radius: 16px; padding: 1rem 1.3rem; margin: .4rem 0 1rem; background: #EEF0FD; color: #3A3560; border-left: 5px solid #3B5BDB; }
+.about-example p { margin: 0; }
+.about-example a { color: #3B5BDB; font-weight: 700; }
+
+.find-tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: .9rem; margin: 1rem 0 2rem; }
+.find { display: block; border-radius: 20px; padding: 1.2rem 1.2rem 1.1rem; min-height: 9.5rem; color: #FFFFFF !important; text-decoration: none !important;
+  transition: transform .2s ease, box-shadow .2s ease; position: relative; overflow: hidden; }
+.find:hover { transform: translateY(-4px); box-shadow: 0 18px 36px -18px rgba(40,20,110,.6); }
+.find .f-ico { font-size: 1.7rem; line-height: 1; }
+.find .f-name { display: block; font-family: "Bitter", serif; font-weight: 800; font-size: 1.3rem; margin: .45rem 0 .25rem; }
+.find .f-txt { display: block; font-size: .9rem; opacity: .9; line-height: 1.45; }
+.f-energy { background: radial-gradient(circle at 85% 10%, rgba(255,138,31,.75), transparent 55%), radial-gradient(circle at 10% 100%, rgba(139,92,255,.6), transparent 55%), #0E0B22; }
+.f-sports { background: linear-gradient(160deg, #0A9DB0, #3B5BDB 55%, #6741D9); }
+.f-other { background: linear-gradient(160deg, #2C1A66, #7D2AE8 60%, #FF8FD1); }
+
+.say-hi { text-align: center; border-radius: 18px; padding: 1.2rem 1.4rem; margin: 2rem 0 1rem; border: 2px solid transparent; color: #3A3560;
+  background: linear-gradient(var(--page), var(--page)) padding-box, var(--b-edge) border-box; }
+.say-hi p { margin: 0 0 .7rem; }
+.say-hi a.hi-btn { display: inline-block; background: linear-gradient(90deg, #0A9DB0, #3B5BDB, #7D2AE8); color: #FFFFFF !important; text-decoration: none !important;
+  font-family: "Barlow Condensed", sans-serif; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; padding: .5rem 1.4rem; border-radius: 999px; }
+
+@media (max-width: 860px) { .questions { grid-template-columns: repeat(2, 1fr); } .find-tiles { grid-template-columns: 1fr; } .find { min-height: 0; } }

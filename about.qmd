@@ -2,27 +2,38 @@
 title: "About"
 ---
 
-I'm Dean. I'm a data analyst with more than 25 years in the world of sports and gaming, and this is my space to share my work. I use it to learn new skills, organise my projects and have some fun with data.
+```{=html}
+<div class="about-hero">
+  <p>I'm <strong>Dean</strong>. I'm a data analyst with more than <strong>25 years</strong> in the world of sports and gaming, and this is my space to share my work. I use it to learn new skills, organise my projects and have some fun with data.</p>
+</div>
+```
 
-::: {.pullquote}
+::: {.pullquote .long}
 Effective business intelligence doesn't stop at what changed.<br>It finds out why.
 :::
 
-## How I look at things
+```{=html}
+<div class="about-h">How I look at things</div>
+<div class="about-lead">Whatever the subject, I keep coming back to the same four questions:</div>
+<div class="questions">
+  <div class="q q1"><div class="q-num">01</div><div class="q-title">What's normal?</div><p>You can't call something surprising until you know what to expect.</p></div>
+  <div class="q q2"><div class="q-num">02</div><div class="q-title">What changed?</div><p>And is it a real change, or just luck or a quirk in the data?</p></div>
+  <div class="q q3"><div class="q-num">03</div><div class="q-title">Why did it change?</div><p>This is where it gets interesting, and where the useful answers are.</p></div>
+  <div class="q q4"><div class="q-num">04</div><div class="q-title">So what?</div><p>What could someone do differently now?</p></div>
+</div>
+<div class="about-example">
+  <p>For example, when I looked at <a href="other_stuff/summer-mobile-vibes/index.html">mobile networks in summer</a>, Marbella and San Sebastián both filled up with visitors, but only Marbella tended to slow down. <em>What</em> happened is a chart. <em>Why</em> it happened is the real story.</p>
+</div>
 
-Whatever the subject, I keep coming back to the same questions:
+<div class="about-h">What you'll find here</div>
+<div class="find-tiles">
+  <a class="find f-energy" href="energy/index.html"><span class="f-ico">⚡</span><span class="f-name">Energy</span><span class="f-txt">Where our power comes from, and what it costs the planet.</span></a>
+  <a class="find f-sports" href="sports-betting/index.html"><span class="f-ico">⚽</span><span class="f-name">Sports Betting</span><span class="f-txt">Odds, probability and the maths behind the prices.</span></a>
+  <a class="find f-other" href="other_stuff/index.html"><span class="f-ico">🌊</span><span class="f-name">Other Stuff</span><span class="f-txt">Mobile networks, climate, health, movement, data art and anything else that makes me curious.</span></a>
+</div>
 
-1. **What's normal?** You can't call something surprising until you know what to expect.
-2. **What changed?** And is it a real change, or just luck or a quirk in the data?
-3. **Why did it change?** This is where it gets interesting, and where the useful answers are.
-4. **So what?** What could someone do differently now?
-
-For example, when I looked at [mobile networks in summer](other_stuff/summer-mobile-vibes/index.qmd), Marbella and San Sebastián both filled up with visitors, but only Marbella tended to slow down. *What* happened is a chart. *Why* it happened is the real story.
-
-## What you'll find here
-
-- **[Energy](energy/index.qmd):** where our power comes from, and what it costs the planet.
-- **[Sports Betting](sports-betting/index.qmd):** odds, probability and the maths behind the prices.
-- **[Other Stuff](other_stuff/index.qmd):** mobile networks, climate, health, movement, data art and anything else that makes me curious.
-
-Everything here is written to be simple, curious and (hopefully) a little bit fun. If something makes you think, or you spot a mistake, say Hi on [LinkedIn](https://www.linkedin.com/in/deanoshaddick/).
+<div class="say-hi">
+  <p>Everything here is written to be simple, curious and (hopefully) a little bit fun. If something makes you think, or you spot a mistake, say hi.</p>
+  <a class="hi-btn" href="https://www.linkedin.com/in/deanoshaddick/" target="_blank">Say hi on LinkedIn →</a>
+</div>
+```

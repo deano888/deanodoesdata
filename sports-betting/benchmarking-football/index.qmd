@@ -66,11 +66,11 @@ Leagues have their own character, but it isn't fixed. Take three of Europe's top
 ![](goals_since_1950_dark_seasons.png){fig-alt="Line graph of average goals per game by season since 1950. Spain falls from 4.33 to 2.69 and England from 3.06 to 2.75. Germany starts at 3.57 in 1963/64 and ends at 3.24."}
 :::
 
-**🇪🇸 Spain** had the wildest ride. The Primera averaged **4.33 goals per game** in 1950/51, and by 1972/73 that had halved to 2.14. It has recovered a little since, to 2.69 in 2025/26.
+[]{.lg-dot .es} **Spain** had the wildest ride. The Primera averaged **4.33 goals per game** in 1950/51, and by 1972/73 that had halved to 2.14. It has recovered a little since, to 2.69 in 2025/26.
 
-**🏴󠁧󠁢󠁥󠁮󠁧󠁿 England** had its own big drop in the 1960s, from 3.73 to 2.36 in just ten years.
+[]{.lg-dot .en} **England** had its own big drop in the 1960s, from 3.73 to 2.36 in just ten years.
 
-**🇩🇪 Germany** held out much longer. The Bundesliga only began in 1963/64, and the goals kept flowing until the mid-1980s before they dried up there too.
+[]{.lg-dot .de} **Germany** held out much longer. The Bundesliga only began in 1963/64, and the goals kept flowing until the mid-1980s before they dried up there too.
 
 Since the 1990s, goals have crept back up in England and Germany, while Spain has stayed roughly where it was. Then there's that Premier League spike in 2023/24: **3.28 goals per game**, the most in England's top flight since 1964/65.
 
