@@ -2,9 +2,7 @@
 title: "About"
 ---
 
-I'm Dean. I'm a data analyst with more than 25 years in the world of sports and gaming, and this is my space to share my work.
-
-I use it to learn new skills, organise my projects and have some fun with data.
+I'm Dean. I'm a data analyst with more than 25 years in the world of sports and gaming, and this is my space to share my work. I use it to learn new skills, organise my projects and have some fun with data.
 
 ::: {.pullquote}
 Effective business intelligence doesn't stop at what changed.<br>It finds out why.
