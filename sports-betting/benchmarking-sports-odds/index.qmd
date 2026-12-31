@@ -89,7 +89,7 @@ Not so fast.
 | 2024/25 | 94.7%  | 94.8%        | 96.6%    |
 :::
 
-One thing that might surprise some people: RTPs **haven't really changed much** over these six seasons.
+One thing that might surprise some people: RTPs **haven't really changed much** over these six seasons, except for William Hill in 2023/24
 
 ::: {.pullquote .long}
 The world cannot be understood without numbers.<br>But the world cannot be understood with numbers alone.

@@ -737,3 +737,16 @@ body.theme-lagoon .formula strong, body.theme-lagoon .formula b { color: #FBD9A6
   font-family: "Barlow Condensed", sans-serif; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; padding: .5rem 1.4rem; border-radius: 999px; }
 
 @media (max-width: 860px) { .questions { grid-template-columns: repeat(2, 1fr); } .find-tiles { grid-template-columns: 1fr; } .find { min-height: 0; } }
+
+/* =========================================================
+   SPORTS · The Beautiful Mosaic: results table
+   ========================================================= */
+/* results table: keep dates on one line, highlight supremacy instead of the match */
+.match-table td { font-size: .95rem; vertical-align: middle; }
+.match-table td:nth-child(1) { white-space: nowrap; }
+.match-table td:nth-child(2) { font-family: inherit !important; font-weight: 600 !important; font-size: .95rem !important; color: inherit !important; }
+.match-table td:nth-child(3) { font-weight: 700; color: #3B5BDB; }
+@media (max-width: 600px) {
+  .match-table th { font-size: .55rem !important; letter-spacing: 0 !important; padding: .4rem .2rem !important; }
+  .match-table td, .match-table td:nth-child(2) { font-size: .74rem !important; padding: .5rem .2rem !important; line-height: 1.35; }
+}

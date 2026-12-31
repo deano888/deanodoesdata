@@ -1,0 +1,132 @@
+---
+title: "The Beautiful ~~Game~~ Mosaic"
+pagetitle: "The Beautiful Mosaic"
+subtitle: "How 11,930 matches give six football leagues their personality."
+author: "Dean Shaddick"
+date: 2026-12-29
+categories: ["Sports Betting", "Benchmarking", "R"]
+description: "What happens when you put every match of a league in one picture? Six leagues, six mosaics."
+image: thumbnail.png
+lang: en-GB
+read: "5 min"
+level: "All"
+lightbox: true
+resources:
+  - beautiful_mosaic.R
+---
+
+::: {.meta-strip}
+[⏱ 5 min read]{} [Level: All]{} [Made with R]{}
+:::
+
+The [last article](../benchmarking-football/index.qmd) looked at football from high above and showed that every league has its own personality, from the goal-happy Bundesliga to the careful Spanish Segunda. But **where does a league's personality come from?**
+
+::: {.band .sand}
+[01]{.num} [The match]{.kicker}
+
+## Small pictures, big picture
+
+Think of a mosaic. From across the room you see one image. Walk up close and you find thousands of little tiles.
+
+A league works the same way, and **its tiles are matches**. Each one brings together two teams, two managers, two squads of players and a crowd, all with personalities of their own. Add them up over a season and you get the personality of the league.
+
+So let's take a closer look. Here are six leagues, the top two divisions in Germany, England and Spain, over the last five full seasons. That gives us **11,930 tiles, or games**.
+:::
+
+## Every match has a place on the mosaic
+
+Drawing them all takes only two questions:
+
+- **Who was better, and by how much?** Home goals minus away goals. This is called **supremacy**.\
+  A home win by 2–1 is +1, and a 0–3 defeat is –3.
+- **How many goals were there?** That 2–1 has 3.
+
+Two answers, one spot (or tile) on the mosaic. Match supremacy is on the x-axis and total goals are on the y-axis. Bigger bubbles mean more matches finished with that score.
+
+::: {.chart-dark}
+![](bubbles_actual.png){fig-alt="Six bubble plots, one per league, of actual supremacy against actual goals. Each bubble is an exact score. All six form a similar V shape, with the biggest bubbles at 1-1, 1-0 and 2-1."}
+:::
+
+Draws climb straight up the middle. There's plenty to spot:
+
+- **1–1 is the most common score in five of the six leagues.** The odd one out is the Segunda, where 1–0 just beats it.
+- **The Bundesliga floats highest.** 41% of its matches have 4 or more goals, against 23% in the Segunda.
+- **Every league leans to the right.** Home teams win about 44% to 46% of matches, and away teams only 26% to 32%.
+
+But you're probably thinking these six graphs all look very similar. **Where has their individual personality gone?**
+
+The problem is that **goals only come in whole numbers**. Nobody has ever won a match by 0.7 goals. A 1–0 could be ninety minutes of total domination or one lucky deflection, and on this mosaic they land on exactly the same spot. The detail that makes each league different is hiding *between* the bubbles.
+
+::: {.pullquote .one-line}
+To see more, goals need to be broken into smaller pieces.
+:::
+
+::: {.band .sea}
+[02]{.num} [The lens]{.kicker}
+
+## Enter expected goals
+
+This is where sportsbooks come in. Before every match they have to judge how likely each result is, and to do that they naturally break goals down into smaller pieces. No team can score 1.6 goals, but a team can be *expected* to.
+
+There are different ways to work out expected goals (**xG**). The best known adds up the quality of the chances created during the match, whilst others use team ratings or past results to calculate the expected goals before the match.
+
+**For this article, I calculated my own pre-match version.** It starts with the average odds for each match, [removes the bookmakers' margin](../benchmarking-sports-odds/index.qmd), and then searches for the pair of numbers that fits them best: goals expected from the home team and from the away team. This technique is known as **optimisation**.
+
+So these numbers describe how a match looked **before kick-off**. And they hold up well: in all six leagues, the average is within 0.07 goals per team of what really happened.
+:::
+
+## Now look again
+
+Same matches, same two questions. This time they're asked *before* the match: who is **expected** to be better, and how many goals are **expected**?
+
+::: {.chart-dark}
+![](bubbles_expected.png){fig-alt="Six bubble plots, one per league, of expected supremacy against expected goals. The top divisions spread into a wide V, while the second divisions form a tight cluster of large bubbles near the centre."}
+:::
+
+**Six leagues, six mosaics.**
+
+The top divisions open up like wings. The further a match sits from the centre line, on either side, the bigger the favourite, and matches with a big favourite tend to bring more goals. That's why the wings point upwards.
+
+The second divisions huddle together in the middle, with big bubbles where match after match looks alike. Around **two in three** of their games are close, compared with half or fewer in the top divisions. A **big favourite**, home or away, means an expected supremacy beyond +1.5 or –1.5. That happens in 13% of Premier League matches, but in just 2% in the Championship.
+
+::: {.band .coral}
+[03]{.num} [The story]{.kicker}
+
+## What the mosaics are telling us
+
+**🦖 The wings belong to a few giants.** When a Bundesliga match has a big favourite, it's Bayern Munich 59% of the time. In Spain, Barcelona and Real Madrid share 81%. In England, it's Manchester City and Liverpool with 61%. Second divisions don't keep their giants for long, because the best teams get promoted.
+
+**🏠 Home is worth about the same everywhere.** In all six leagues, playing at home tips the scales by roughly 0.3 expected goals. But the more equal the teams, the more that little push matters. The home team is the favourite in **81%** of Segunda matches, but only 63% in the Premier League, where a giant is a giant wherever it plays.
+
+**🎲 And football is football.** Even a big favourite fails to win **one time in five**.
+:::
+
+::: {.odds-table .light .match-table}
+| Date        | Match                          | Pre-match supremacy | Pre-match total goals | Final score |
+|:-----------:|:------------------------------:|:-------------------:|:---------------------:|:-----------:|
+| 21 Jan 2024 | Bayern Munich v Werder Bremen  | +2.79               | 4.14                  | 0–1         |
+| 15 Dec 2024 | Barcelona v Leganés            | +2.37               | 3.72                  | 0–1         |
+| 12 Nov 2022 | Manchester City v Brentford    | +2.36               | 3.66                  | 1–2         |
+| 11 Apr 2026 | Coventry v Sheffield Wednesday | +2.33               | 3.66                  | 0–0         |
+| 17 Sep 2022 | Augsburg v Bayern Munich       | –2.32               | 3.92                  | 1–0         |
+:::
+
+::: {.table-note}
+The biggest favourites of all, home or away, were Bayern Munich against Holstein Kiel (+3.25), the lonely dot furthest to the right on the Bundesliga's graph. They only just won, 4–3.
+:::
+
+## So, where does a league's personality come from?
+
+From its matches, and above all from **how equal the teams are**. A league with a few giants grows wings. A league of equals huddles together. Neither is better: one gives you greatness, the other gives you a real contest almost every week.
+
+The final scores alone couldn't show that. Six leagues looked almost the same, until goals were broken into smaller pieces and their personalities appeared.
+
+And this isn't only about football. Behind every average, whether it's a salary, a temperature or a waiting time, there's a crowd of small stories. The average tells you *what* is happening. The small pieces tell you *why*. **So next time a single number tries to explain it all, take a closer look at the tiles!**
+
+::: {.safer-gambling}
+**Please gamble responsibly.** [BeGambleAware](https://www.begambleaware.org/){target="_blank"} (UK) · [Jugar Bien](https://www.jugarbien.es/){target="_blank"} (Spain)
+:::
+
+::: {.sources-note}
+**Data:** results and average pre-match odds from [football-data.co.uk](https://football-data.co.uk/data.php){target="_blank"}, seasons 2021/22 to 2025/26. "Close" means a gap of under 0.5 expected goals, and "big favourite" means an expected supremacy above +1.5 or below –1.5. **Code:** [download the R script](beautiful_mosaic.R).
+:::

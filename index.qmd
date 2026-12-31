@@ -51,7 +51,7 @@ format:
       </svg>
       <span class="p-num">03</span>
       <div class="p-body">
-        <span class="p-chip">Coming soon: a poster about Pacific sea levels</span>
+        <span class="p-chip">New: Summer Mobile Vibes · Pacific Dataviz 2026</span>
         <h2 class="p-name">Other Stuff</h2>
         <p class="p-desc">Artwork, side projects and experiments.</p>
         <span class="p-go">Explore →</span>
@@ -64,9 +64,8 @@ format:
     <span class="t-label">NEW</span>
     <div class="t-track"><div class="t-move">
       <a href="energy/brief-history-of-energy/index.html">⚡ A Brief History of Energy · 8 min</a>
-      <a href="sports-betting/gambling-foundations/index.html">🎲 Gambling Foundations · 4 min</a>
+      <a href="sports-betting/benchmarking-football/index.html">⚽ Benchmarking Sports: Football · 3 min</a>
       <a href="energy/brief-history-of-energy/index.html">⚡ A Brief History of Energy · 8 min</a>
-      <a href="sports-betting/gambling-foundations/index.html">🎲 Gambling Foundations · 4 min</a>
     </div></div>
   </div>
 </section>

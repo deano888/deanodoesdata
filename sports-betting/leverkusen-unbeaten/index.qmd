@@ -3,7 +3,7 @@ title: "Leverkusen: The Unbeatables"
 subtitle: "34 games, 0 defeats. A fun little app built on StatsBomb's free data from Bayer Leverkusen's historic 2023/24 season."
 author: "Dean Shaddick"
 date: 2026-12-20
-categories: ["Sports Betting", "Football", "App"]
+categories: ["Sports Betting", "Football", "App", "Python"]
 description: "An interactive app about Bayer Leverkusen's unbeaten 2023/24 Bundesliga season, built on StatsBomb's free event data."
 image: thumbnail.png
 read: "1 min"

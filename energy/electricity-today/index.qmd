@@ -1,0 +1,223 @@
+---
+title: "Is Today Normal?"
+subtitle: "How green is Spain's electricity right now, and is that unusual? This page updates itself every day."
+author: "Dean Shaddick"
+date: 2026-12-30
+categories: ["Energy", "Live data", "R"]
+description: "Spain's electricity mix, updated daily and compared with what's normal for the time of year."
+body-classes: theme-plasma
+image: thumbnail.png
+read: "Live"
+level: "All"
+resources:
+  - electricity_daily.csv
+---
+
+::: {.meta-strip}
+[🔄 Updates daily]{} [Level: All]{} [Made with R]{}
+:::
+
+```{=html}
+<style>
+.live { text-align: center; }
+.live .hero { background: radial-gradient(circle at 50% 0%, rgba(139,92,255,.55), transparent 65%), #0E0B22; color: #E9E6FA; border-radius: 20px; padding: 1.8rem 1.4rem 1.9rem; margin: 1.2rem 0 1.6rem; position: relative; overflow: hidden; }
+.live .hero::after { content: ""; position: absolute; inset: auto 0 0 0; height: 5px; background: var(--b-edge); }
+.live .when { font-family: "Barlow Condensed", sans-serif; text-transform: uppercase; letter-spacing: .12em; color: #C9B5FF; }
+.live .big { font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: 6rem; line-height: 1.05; color: #FFF; text-shadow: 0 0 28px rgba(177,140,255,.9); }
+.live .verdict { display: inline-block; background: #FFC93C; color: #17142B; font-weight: 700; border-radius: 999px; padding: .3rem 1.1rem; margin: .8rem 0 .7rem; }
+.live .card-w { background: #FFF; border-radius: 20px; padding: 1.4rem 1.4rem 1.2rem; margin: 0 0 1.6rem; box-shadow: 0 12px 32px -18px rgba(60,30,140,.35); position: relative; }
+.live .c-title { font-family: "Bitter", serif; font-weight: 800; font-size: 1.25rem; color: var(--ink); }
+.live .c-sub { color: var(--muted); font-size: .92rem; margin-bottom: .8rem; }
+.live .keys { display: flex; justify-content: center; flex-wrap: wrap; gap: .3rem 1.4rem; font-size: .88rem; color: var(--ink); }
+.live .keys i { display: inline-block; width: 22px; margin-right: .4rem; vertical-align: middle; }
+.live svg { width: 100%; height: auto; display: block; }
+.live svg text { font-size: 13px; fill: #6C6886; }
+.live .tip { position: absolute; pointer-events: none; background: #17142B; color: #FFF; border-radius: 10px; padding: .45rem .75rem; font-size: .85rem; line-height: 1.45; opacity: 0; transition: opacity .12s; white-space: nowrap; transform: translateX(-50%); }
+.live .row-b { display: grid; grid-template-columns: 8.5rem 1fr 8.5rem; align-items: center; gap: .8rem; margin: .5rem 0; font-size: .95rem; }
+.live .row-b .nm { text-align: right; } .live .row-b .vl { text-align: left; } .live .row-b .vl small { color: var(--muted); }
+.live .track { position: relative; height: 18px; background: #F1EFF9; border-radius: 4px; }
+.live .fill { height: 100%; border-radius: 0 4px 4px 0; }
+.live .mark { position: absolute; top: -4px; bottom: -4px; width: 3px; background: #17142B; border-radius: 2px; }
+.live details { margin: 0 0 1.6rem; } .live summary { cursor: pointer; color: var(--quote); font-weight: 600; }
+.live table { margin: .8rem auto; font-size: .9rem; } .live td, .live th { padding: .25rem .9rem; text-align: center; }
+.live .late { background: #FFF1D0; color: #17142B; border-radius: 12px; padding: .6rem 1rem; margin-bottom: 1rem; }
+.live .flow { display: grid; grid-template-columns: repeat(4, 1fr); gap: .8rem; margin: 1rem 0 2rem; }
+.live .flow div { background: #FFF; border: 1.5px solid #DCD4FA; border-radius: 14px; padding: .9rem .7rem; font-size: .9rem; }
+.live .flow b { display: block; font-size: 1.02rem; }
+.live .flow span { font-size: 1.6rem; }
+@media (max-width: 600px) { .live .big { font-size: 4.4rem; } .live .row-b { grid-template-columns: 5.6rem 1fr 5.4rem; gap: .5rem; font-size: .85rem; } .live .flow { grid-template-columns: repeat(2, 1fr); } .live svg text { font-size: 20px; } }
+</style>
+
+<div class="live" id="live">
+  <div id="live-late"></div>
+  <div class="hero">
+    <div class="when" id="live-when">Loading the latest data…</div>
+    <div class="big" id="live-big">–</div>
+    <div>of Spain's electricity came from renewables</div>
+    <div class="verdict" id="live-verdict">Just a moment</div>
+    <div id="live-normal"></div>
+  </div>
+
+  <div class="card-w" id="live-chart-card">
+    <div class="c-title">The last 30 days</div>
+    <div class="c-sub">Renewable share of electricity, day by day</div>
+    <div id="live-chart"></div>
+    <div class="keys">
+      <span><i style="border-top:3px solid #6B3FE0"></i>This year</span>
+      <span><i style="border-top:3px dashed #8A86A3"></i>Same day last year</span>
+      <span><i style="height:12px;background:#E4DCFB;border-radius:3px"></i>Normal range</span>
+    </div>
+    <div class="tip" id="live-tip"></div>
+  </div>
+
+  <div class="card-w">
+    <div class="c-title">Where it came from</div>
+    <div class="c-sub">Share of the day's electricity. The black line is normal for the time of year.</div>
+    <div id="live-mix"></div>
+    <div class="keys" style="margin-top:.8rem">
+      <span><i style="height:12px;background:#6B3FE0;border-radius:3px"></i>Renewable</span>
+      <span><i style="height:12px;background:#A9A4BF;border-radius:3px"></i>Not renewable</span>
+    </div>
+  </div>
+
+  <details><summary>See the numbers</summary><div id="live-table"></div></details>
+</div>
+```
+
+## How this page stays fresh
+
+```{=html}
+<div class="live"><div class="flow">
+  <div><span>📥</span><b>Collect</b>A robot asks Red Eléctrica for the latest figures every morning</div>
+  <div><span>🔍</span><b>Check</b>Do the parts add up? Is anything repeated or impossible?</div>
+  <div><span>💾</span><b>Store</b>Good data is saved, with a full history of every change</div>
+  <div><span>📊</span><b>Compare</b>This page reads the new data and asks: is today normal?</div>
+</div></div>
+```
+
+If a check fails, nothing is saved and the page keeps the last good data. A missing number is better than a wrong one.
+
+## What does "normal" mean here?
+
+For each day, I look at **the same time of year in previous years** (a week either side, up to three years back). The average of those days is what's normal. The normal range covers the middle 80% of them, so about one day in ten is above it and one in ten below.
+
+It's a simple start, and it has one known weakness: Spain keeps adding solar panels and wind turbines, so newer days have a head start over older ones. Separating that growth from the weather is the next improvement.
+
+::: {.sources-note}
+**Data:** [Red Eléctrica, REData](https://www.ree.es/en/datos/generation){target="_blank"}, daily generation for all of Spain. Recent figures are provisional and can change. The energy that homes make and use from their own solar panels isn't included. **Code:** [see the pipeline on GitHub](https://github.com/deano888/deanodoesdata/tree/main/pipeline){target="_blank"}.
+:::
+
+```{=html}
+<script>
+(function () {
+  // The newest file on GitHub first; the copy published with the site as a backup
+  var SOURCES = [
+    "https://raw.githubusercontent.com/deano888/deanodoesdata/main/energy/electricity-today/electricity_daily.csv",
+    "electricity_daily.csv"
+  ];
+  var DAY = 864e5, $ = function (id) { return document.getElementById(id); };
+  var MIX = [["wind", "Wind", 1], ["solar", "Solar", 1], ["hydro", "Hydro", 1], ["other_renewable", "Other green", 1],
+             ["nuclear", "Nuclear", 0], ["gas", "Gas", 0], ["other_nonrenewable", "Other", 0]];
+
+  function load(i) {
+    return fetch(SOURCES[i], { cache: "no-cache" })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+      .catch(function (e) { if (i + 1 < SOURCES.length) return load(i + 1); throw e; });
+  }
+  function parse(text) {
+    var lines = text.trim().split(/\r?\n/), head = lines[0].split(",");
+    return lines.slice(1).map(function (l) {
+      var v = l.split(","), d = {};
+      head.forEach(function (h, j) { d[h] = h === "date" ? v[j] : +v[j]; });
+      d.renewable = d.wind + d.solar + d.hydro + d.other_renewable;
+      return d;
+    });
+  }
+  function iso(t) { return new Date(t).toISOString().slice(0, 10); }
+  function nice(s, opt) { return new Date(s + "T12:00Z").toLocaleDateString("en-GB", opt || { weekday: "long", day: "numeric", month: "long", year: "numeric" }); }
+  function pct(d, k) { return 100 * d[k] / d.total; }
+  function yearsBack(s, n) { return Date.UTC(+s.slice(0, 4) - n, +s.slice(5, 7) - 1, +s.slice(8)); }
+
+  function show(rows) {
+    var by = {}; rows.forEach(function (d) { by[d.date] = d; });
+    var last = rows[rows.length - 1];
+
+    // Days within a week of the same date, in up to three earlier years
+    function peers(s) {
+      var out = [];
+      for (var y = 1; y <= 3; y++) for (var k = -7; k <= 7; k++) {
+        var p = by[iso(yearsBack(s, y) + k * DAY)]; if (p) out.push(p);
+      }
+      return out;
+    }
+    function normal(s, key) {
+      var v = peers(s).map(function (d) { return pct(d, key); }).sort(function (a, b) { return a - b; });
+      if (v.length < 7) return null;
+      function q(p) { var h = (v.length - 1) * p, f = Math.floor(h); return v[f] + (h - f) * ((v[f + 1] || v[f]) - v[f]); }
+      return { mean: v.reduce(function (a, b) { return a + b; }, 0) / v.length, lo: q(.1), hi: q(.9) };
+    }
+
+    // Headline
+    var now = pct(last, "renewable"), n = normal(last.date, "renewable");
+    $("live-when").textContent = nice(last.date);
+    $("live-big").textContent = now.toFixed(0) + "%";
+    if (n) {
+      $("live-verdict").textContent = now > n.hi ? "Higher than normal ↑" : now < n.lo ? "Lower than normal ↓" : "A normal day ✓";
+      $("live-normal").textContent = "Normal for this time of year is about " + n.mean.toFixed(0) + "%, and most days fall between " + n.lo.toFixed(0) + "% and " + n.hi.toFixed(0) + "%.";
+    } else $("live-verdict").textContent = "Not enough history yet";
+    var age = Math.floor((Date.now() - Date.parse(last.date)) / DAY);
+    if (age > 4) $("live-late").innerHTML = '<div class="late">⏳ The newest data is ' + age + " days old. The robot may need a hand.</div>";
+
+    // Last 30 days
+    var end = Date.parse(last.date), days = [];
+    for (var i = 29; i >= 0; i--) {
+      var s = iso(end - i * DAY), a = by[s], b = by[iso(yearsBack(s, 1))];
+      days.push({ s: s, now: a ? pct(a, "renewable") : null, was: b ? pct(b, "renewable") : null, n: normal(s, "renewable") });
+    }
+    var W = 760, H = 320, L = 46, R = 46, T = 14, B = 34;
+    var X = function (i) { return L + i * (W - L - R) / 29; }, Y = function (v) { return T + (100 - v) * (H - T - B) / 100; };
+    function line(k) { var pen = 0; return days.map(function (d, i) { if (d[k] == null) { pen = 0; return ""; } return (pen++ ? "L" : "M") + X(i).toFixed(1) + " " + Y(d[k]).toFixed(1); }).join(""); }
+    var svg = '<svg viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="Renewable share of Spain\'s electricity over the last 30 days, compared with last year and the normal range">';
+    [0, 25, 50, 75, 100].forEach(function (v) { svg += '<line x1="' + L + '" x2="' + (W - R) + '" y1="' + Y(v) + '" y2="' + Y(v) + '" stroke="#ECEAF5"/><text x="' + (L - 8) + '" y="' + (Y(v) + 4) + '" text-anchor="end">' + v + "%</text>"; });
+    var run = [];
+    function band() { if (run.length > 1) svg += '<path fill="#E4DCFB" d="M' + run.map(function (i) { return X(i) + " " + Y(days[i].n.hi); }).join("L") + "L" + run.slice().reverse().map(function (i) { return X(i) + " " + Y(days[i].n.lo); }).join("L") + 'Z"/>'; run = []; }
+    days.forEach(function (d, i) { if (d.n) run.push(i); else band(); }); band();
+    svg += '<path d="' + line("was") + '" fill="none" stroke="#8A86A3" stroke-width="2" stroke-dasharray="5 4"/>';
+    svg += '<path d="' + line("now") + '" fill="none" stroke="#6B3FE0" stroke-width="3" stroke-linejoin="round"/>';
+    svg += '<circle cx="' + X(29) + '" cy="' + Y(now) + '" r="6" fill="#6B3FE0" stroke="#FFF" stroke-width="2"/>';
+    [0, 7, 14, 22, 29].forEach(function (i) { svg += '<text x="' + X(i) + '" y="' + (H - 8) + '" text-anchor="middle">' + nice(days[i].s, { day: "numeric", month: "short" }) + "</text>"; });
+    svg += '<line id="live-hair" y1="' + T + '" y2="' + (H - B) + '" stroke="#17142B" stroke-width="1" opacity="0"/></svg>';
+    $("live-chart").innerHTML = svg;
+    var el = $("live-chart").firstChild, tip = $("live-tip"), hair = $("live-hair"), card = $("live-chart-card");
+    function off() { tip.style.opacity = 0; hair.setAttribute("opacity", 0); }
+    el.addEventListener("pointermove", function (e) {
+      var r = el.getBoundingClientRect(), c = card.getBoundingClientRect();
+      var i = Math.max(0, Math.min(29, Math.round(((e.clientX - r.left) * W / r.width - L) / (W - L - R) * 29))), d = days[i];
+      hair.setAttribute("x1", X(i)); hair.setAttribute("x2", X(i)); hair.setAttribute("opacity", .35);
+      tip.innerHTML = "<b>" + nice(d.s, { weekday: "short", day: "numeric", month: "short" }) + "</b><br>This year: " + (d.now == null ? "no data" : d.now.toFixed(0) + "%") +
+        "<br>Last year: " + (d.was == null ? "no data" : d.was.toFixed(0) + "%") + (d.n ? "<br>Normal: " + d.n.lo.toFixed(0) + "–" + d.n.hi.toFixed(0) + "%" : "");
+      tip.style.left = Math.max(85, Math.min(c.width - 85, r.left - c.left + X(i) * r.width / W)) + "px";
+      tip.style.top = (r.top - c.top + 6) + "px"; tip.style.opacity = 1;
+    });
+    el.addEventListener("pointerleave", off);
+
+    // Mix
+    var mix = MIX.map(function (m) { return { name: m[1], green: m[2], v: pct(last, m[0]), n: normal(last.date, m[0]) }; });
+    var top = Math.max.apply(null, mix.map(function (m) { return Math.max(m.v, m.n ? m.n.mean : 0); })) * 1.05;
+    $("live-mix").innerHTML = mix.map(function (m) {
+      return '<div class="row-b"><span class="nm">' + m.name + '</span><div class="track"><div class="fill" style="width:' + 100 * m.v / top + "%;background:" + (m.green ? "#6B3FE0" : "#A9A4BF") + '"></div>' +
+        (m.n ? '<div class="mark" style="left:' + 100 * m.n.mean / top + '%"></div>' : "") + '</div><span class="vl"><b>' + m.v.toFixed(0) + "%</b>" + (m.n ? " <small>normal " + m.n.mean.toFixed(0) + "%</small>" : "") + "</span></div>";
+    }).join("");
+
+    // Table
+    $("live-table").innerHTML = "<table><thead><tr><th>Day</th><th>This year</th><th>Last year</th><th>Normal range</th></tr></thead><tbody>" + days.slice().reverse().map(function (d) {
+      return "<tr><td>" + nice(d.s, { day: "numeric", month: "short" }) + "</td><td>" + (d.now == null ? "–" : d.now.toFixed(1) + "%") + "</td><td>" + (d.was == null ? "–" : d.was.toFixed(1) + "%") + "</td><td>" + (d.n ? d.n.lo.toFixed(0) + "–" + d.n.hi.toFixed(0) + "%" : "–") + "</td></tr>";
+    }).join("") + "</tbody></table>";
+  }
+
+  load(0).then(function (t) { show(parse(t)); }).catch(function () {
+    $("live-when").textContent = "The data didn't load"; $("live-verdict").textContent = "Please try again in a few minutes";
+  });
+})();
+</script>
+```

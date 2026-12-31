@@ -73,6 +73,7 @@ Leagues have their own character, but it isn't fixed. Take three of Europe's top
 []{.lg-dot .de} **Germany** held out much longer. The Bundesliga only began in 1963/64, and the goals kept flowing until the mid-1980s before they dried up there too.
 
 Since the 1990s, goals have crept back up in England and Germany, while Spain has stayed roughly where it was. Then there's that Premier League spike in 2023/24: **3.28 goals per game**, the most in England's top flight since 1964/65.
+This was largely caused by referees adding more injury time to games.
 
 ## So what happened?
 
