@@ -137,7 +137,7 @@
     "href": "energy/index.html",
     "title": "Energy",
     "section": "",
-    "text": "Is Today Normal?\n\n\n\nDec 30, 2026\n\n\n\n\n\n\nRead\n\n\nLive\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nA Brief History of Energy\n\n\n\nNov 19, 2026\n\n\n\n\n\n\nRead\n\n\n8 min\n\n\n\n\n\n\n\n\nNo matching items"
+    "text": "A Brief History of Energy\n\n\n\nNov 19, 2026\n\n\n\n\n\n\nRead\n\n\n8 min\n\n\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "energy/brief-history-of-energy/index.html",
@@ -194,27 +194,6 @@
     "title": "About",
     "section": "",
     "text": "I'm Dean. I'm a data analyst with more than 25 years in the world of sports and gaming, and this is my space to share my work. I use it to learn new skills, organise my projects and have some fun with data.\n\n\nEffective business intelligence doesn’t stop at what changed.It finds out why.\n\nHow I look at things\nWhatever the subject, I keep coming back to the same four questions:\n\n  01What's normal?You can't call something surprising until you know what to expect.\n  02What changed?And is it a real change, or just luck or a quirk in the data?\n  03Why did it change?This is where it gets interesting, and where the useful answers are.\n  04So what?What could someone do differently now?\n\n\n  For example, when I looked at mobile networks in summer, Marbella and San Sebastián both filled up with visitors, but only Marbella tended to slow down. What happened is a chart. Why it happened is the real story.\n\n\nWhat you'll find here\n\n  ⚡EnergyWhere our power comes from, and what it costs the planet.\n  ⚽Sports BettingOdds, probability and the maths behind the prices.\n  🌊Other StuffMobile networks, climate, health, movement, data art and anything else that makes me curious.\n\n\n\n  Everything here is written to be simple, curious and (hopefully) a little bit fun. If something makes you think, or you spot a mistake, say hi.\n  Say hi on LinkedIn →"
-  },
-  {
-    "objectID": "energy/electricity-today/index.html",
-    "href": "energy/electricity-today/index.html",
-    "title": "Is Today Normal?",
-    "section": "",
-    "text": "🔄 Updates daily Level: All Made with R"
-  },
-  {
-    "objectID": "energy/electricity-today/index.html#how-this-page-stays-fresh",
-    "href": "energy/electricity-today/index.html#how-this-page-stays-fresh",
-    "title": "Is Today Normal?",
-    "section": "How this page stays fresh",
-    "text": "How this page stays fresh\n\n  📥CollectA robot asks Red Eléctrica for the latest figures every morning\n  🔍CheckDo the parts add up? Is anything repeated or impossible?\n  💾StoreGood data is saved, with a full history of every change\n  📊CompareThis page reads the new data and asks: is today normal?\n\nIf a check fails, nothing is saved and the page keeps the last good data. A missing number is better than a wrong one."
-  },
-  {
-    "objectID": "energy/electricity-today/index.html#what-does-normal-mean-here",
-    "href": "energy/electricity-today/index.html#what-does-normal-mean-here",
-    "title": "Is Today Normal?",
-    "section": "What does “normal” mean here?",
-    "text": "What does “normal” mean here?\nFor each day, I look at the same time of year in previous years (a week either side, up to three years back). The average of those days is what’s normal. The normal range covers the middle 80% of them, so about one day in ten is above it and one in ten below.\nIt’s a simple start, and it has one known weakness: Spain keeps adding solar panels and wind turbines, so newer days have a head start over older ones. Separating that growth from the weather is the next improvement.\n\nData: Red Eléctrica, REData, daily generation for all of Spain. Recent figures are provisional and can change. The energy that homes make and use from their own solar panels isn’t included. Code: see the pipeline on GitHub."
   },
   {
     "objectID": "index.html",
